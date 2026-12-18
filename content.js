@@ -29021,33 +29021,19 @@
         }
         return '1.0.0';
     }
+    // OpenChess: update/version checking removed. No Supabase version_config
+    // lookup, no outage lock, no "update_required" gate. The installed build
+    // is always treated as the current one.
     async function localVar12740(localVar12741 = {}) {
         const localVar12742 = localVar12737();
-        try {
-            const { data: localVar12743, error: localVar12744 } = await localVar12705["from"]("version_config")["select"]("latest_version, minimum_supported_version, update_url, release_notes_url, enabled")['eq']("enabled", !0x0)["order"]("published_at", {
-                'ascending': !0x1
-            })['limit'](0x1)["maybeSingle"]();
-            if (localVar12744)
-                throw localVar12744;
-            if (!localVar12743 || !localVar12743["latest_version"] || !localVar12709(String(localVar12743["latest_version"])))
-                return console['debug']?.('[ChessAssist\x20Version]\x20Missing\x20or\x20malformed\x20enabled\x20version_config\x20row.'), {
-                    'isCompatible': !0x1, 'isExactMatch': !0x1, 'installedVersion': localVar12742, 'latestVersion': localVar12735?.["latestVersion"] || localVar12742, 'updateUrl': localVar12743?.['update_url'] || localVar12731, 'error': "MALFORMED_VERSION_CONFIG", 'failureReason': "CONFIG_ERROR"
-                };
-            const localVar12745 = localVar12707(String(localVar12743["latest_version"])), localVar12746 = localVar12743['update_url'] || localVar12731, localVar12747 = localVar12743["release_notes_url"] || void 0x0, localVar12748 = localVar12728(localVar12742, localVar12745), localVar12749 = {
-                'isCompatible': localVar12748, 'isExactMatch': localVar12748, 'installedVersion': localVar12742, 'latestVersion': localVar12745, 'updateUrl': localVar12746, 'releaseNotesUrl': localVar12747
-            };
-            return localVar12735 = localVar12749, localVar12736 = Date['now'](), localVar12749;
-        }
-        catch (localVar12750) {
-            console["debug"]?.("[ChessAssist Version] Version check request failed:", localVar12750);
-            const localVar12751 = localVar12733(), localVar12752 = localVar12736 > 0x0 && Date["now"]() - localVar12736 < localVar12751;
-            if (localVar12741['allowGracePeriod'] && localVar12735 && localVar12752)
-                return localVar12735;
-            const localVar12753 = localVar12750 instanceof Error ? localVar12750["message"] : typeof localVar12750 == "object" && localVar12750 !== null && 'message' in localVar12750 ? String(localVar12750["message"]) : "NETWORK_ERROR";
-            return {
-                'isCompatible': !0x1, 'isExactMatch': !0x1, 'installedVersion': localVar12742, 'latestVersion': localVar12735?.['latestVersion'] || localVar12742, 'updateUrl': localVar12735?.['updateUrl'] || localVar12731, 'error': localVar12753 || 'NETWORK_ERROR', 'failureReason': 'NETWORK_ERROR'
-            };
-        }
+        const localVar12749 = {
+            'isCompatible': !0x0, 'isExactMatch': !0x0,
+            'installedVersion': localVar12742, 'latestVersion': localVar12742,
+            'updateUrl': '', 'releaseNotesUrl': ''
+        };
+        localVar12735 = localVar12749;
+        localVar12736 = Date['now']();
+        return localVar12749;
     }
     var localVar12754 = "chessassist_installation_id", localVar12755 = "chessassist_active_device_session", localVar12756 = localVar6815("VITE_HEARTBEAT_INTERVAL_MS", 0xb4 * 0x3e8), localVar12757 = localVar6815("VITE_RUNTIME_VERSION_CHECK_MS", 0x384 * 0x3e8);
     function localVar12758(localVar12759, localVar12760) {
@@ -29104,8 +29090,6 @@
             try {
                 this['updateState']({
                     'status': "initializing", 'isLoading': !0x0, 'error': null
-                }), this["updateState"]({
-                    'status': 'version_checking'
                 });
                 const localVar12768 = await localVar12740({
                     'allowGracePeriod': !0x1
@@ -29546,24 +29530,8 @@
             this["heartbeatTimer"] && (clearInterval(this['heartbeatTimer']), this["heartbeatTimer"] = null);
         }
         ["startRuntimeVersionCheckTimer"]() {
-            this["stopRuntimeVersionCheckTimer"](), this["versionTimer"] = setInterval(async () => {
-                if (this["state"]["status"] !== "ready")
-                    return;
-                const localVar12852 = await localVar12740({
-                    'allowGracePeriod': !0x0
-                });
-                if (!localVar12852["isExactMatch"]) {
-                    if (localVar12852['failureReason'] || localVar12852["error"]) {
-                        console["debug"]?.('[ChessAssist\x20Version]\x20Runtime\x20version\x20outage\x20grace\x20period\x20expired.\x20Locking\x20temporarily.'), this['sessionGeneration']++, this["stopHeartbeatTimer"](), this["stopRuntimeVersionCheckTimer"](), this["stopEntitlementTimer"](), this["updateState"]({
-                            'status': "recoverable_error", 'entitlement': null, 'isAppReady': !0x1, 'version': localVar12852, 'error': "Unable to reach version service. Please check your internet connection."
-                        }), this["broadcastAppLock"]("CONNECTION_REQUIRED");
-                        return;
-                    }
-                    console["debug"]?.("[ChessAssist Version] New version detected during runtime. Locking app."), this["sessionGeneration"]++, this["stopHeartbeatTimer"](), this["stopRuntimeVersionCheckTimer"](), this["stopEntitlementTimer"](), this["updateState"]({
-                        'status': 'update_required', 'entitlement': null, 'isAppReady': !0x1, 'version': localVar12852
-                    }), this["broadcastAppLock"]("UPDATE_REQUIRED");
-                }
-            }, localVar12757);
+            // OpenChess: no periodic update checks and no mid-game lockouts.
+            this["stopRuntimeVersionCheckTimer"]();
         }
         ["stopRuntimeVersionCheckTimer"]() {
             this["versionTimer"] && (clearInterval(this["versionTimer"]), this["versionTimer"] = null);

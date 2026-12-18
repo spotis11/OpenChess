@@ -28,6 +28,7 @@ The extension requests `activeTab`, `storage`, and `tabs`, with host access for 
 
 - The packaged JavaScript is minified/obfuscated from the upstream build; engine binaries and web assets are shipped byte-for-byte from the source package.
 - Manifest name/version are set to `OpenChess V1 beta` / `1.0.0`.
+- Update/version checking has been removed: the extension never contacts a version service, never shows an "update required" lock, and does not run a periodic version timer.
 - The only image in this README is the OpenChess logo; no chess.ai photos or third-party branding images are used.
 
 ## Fair play
