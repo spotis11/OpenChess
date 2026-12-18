@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "OpenChess V1 beta",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "OpenChess V1 beta — improve your chess with bundled engines, best-move arrows and analysis.",
   "action": {
     "default_popup": "popup.html",
@@ -26,8 +26,7 @@
     "*://*.chess.com/*",
     "*://chess.com/*",
     "*://*.lichess.org/*",
-    "*://lichess.org/*",
-    "https://kqxwbgllppfdixdamlzm.supabase.co/*"
+    "*://lichess.org/*"
   ],
   "content_scripts": [
     {
