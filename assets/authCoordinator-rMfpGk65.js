@@ -14,7 +14,7 @@ const localVar0001 = localVar0002;
         }
     }
 }(localVar0009, 0xf0df7));
-function localVar0009() { const localVar0010 = ['debug', 'startHeartbeatTimer', 'email', 'signIn', 'MALFORMED_VERSION_CONFIG', 'handleDeviceRevocation', '14KRyvUw', 'signInWithPassword', 'Email\x20is\x20still\x20unverified.\x20Please\x20click\x20the\x20confirmation\x20link\x20sent\x20to\x20your\x20inbox.', '9356530ymdKAM', '[ChessAssist\x20AuthCoordinator]\x20Sign\x20out\x20error:', 'major', 'mapUser', 'length', 'expires_at', 'chesscomUsername', 'state', 'getManifest', 'claimed_at', 'NETWORK_ERROR', 'patch', 'authorizeUrl', 'subscribe', 'includes', 'stateListeners', 'refreshDiscordStatus', 'stopHeartbeatTimer', 'message', '[ChessAssist\x20StorageAdapter]\x20getItem\x20failed\x20for\x20key\x20\x22', 'recoverable_error', 'concat', 'randomUUID', 'object', '[ChessAssist\x20Entitlement]\x20Unexpected\x20verification\x20error\x20(failing\x20closed):', 'status', '122781TYjRBg', 'isExactMatch', 'set', 'unsubscribeRealtimeRevocation', 'stringify', '[ChessAssist\x20Supabase]\x20VITE_SUPABASE_URL\x20or\x20VITE_SUPABASE_ANON_KEY\x20is\x20missing\x20from\x20environment.', 'latestVersion', '[ChessAssist\x20Device]\x20Heartbeat\x20network\x20error:', 'heartbeat_device_session', 'Failed\x20to\x20initiate\x20Discord\x20authorization.', 'scheduleEntitlementExpiryTimer', 'isFinite', 'ensure_user_profile', 'username,\x20chesscom_username,\x20lichess_username,\x20created_at,\x20updated_at', 'replace', 'VITE_HEARTBEAT_INTERVAL_MS', '[ChessAssist\x20StorageAdapter]\x20removeItem\x20failed\x20for\x20key\x20\x22', 'complete', 'connected_at', 'heartbeatTimer', 'inst_', 'delete', 'You\x20must\x20be\x20signed\x20in\x20to\x20update\x20linked\x20accounts.', 'onRemoved', 'from', 'LOGOUT', 'CONFIG_ERROR', '/reset-password', 'latest_version,\x20minimum_supported_version,\x20update_url,\x20release_notes_url,\x20enabled', 'error', 'realtimeChannel', 'data', 'identities', 'CONNECTION_REQUIRED', 'boolean', 'resendVerificationEmail', 'stopEntitlementTimer', 'removeItem', 'Sign\x20in\x20failed.\x20No\x20user\x20returned.', 'startRuntimeVersionCheckTimer', 'slice', 'rpc', 'now', 'update_required', 'chesscom_username', 'test', 'An\x20active\x20internet\x20connection\x20is\x20required\x20to\x20verify\x20the\x20installed\x20version.', 'select', 'get', 'CHESSASSIST_APP_LOCKED', '[ChessAssist\x20Device]\x20registerDeviceSession\x20error:', 'latest_version', 'tabs', '2UzgyFK', 'user_metadata', '[ChessAssist\x20Version]\x20Version\x20check\x20request\x20failed:', 'chessassist_active_device_session', 'discord_user_id,\x20discord_username,\x20connected_at,\x20disconnected_at,\x20is_connected', 'maybeSingle', 'Failed\x20to\x20register\x20active\x20device\x20session.\x20Please\x20try\x20again.', 'updated_at', 'session_id', 'free', 'user_id', 'setItem', 'version', 'runtime', 'Bearer\x20', 'disconnected_at', 'session_revoked', 'already\x20taken', 'updateState', 'addStateListener', 'watchDiscordOAuthTab', 'email_confirmed_at', 'user_', 'entitlementTimer', 'update', 'Username\x20must\x20be\x202-30\x20characters\x20using\x20letters,\x20numbers,\x20underscores,\x20or\x20hyphens.', '[ChessAssist\x20AuthCoordinator]\x20Sign\x20in\x20error:', '/functions/v1/discord-oauth/disconnect', 'limit', 'registerDeviceSession', 'email_verification_required', 'VITE_RUNTIME_VERSION_CHECK_MS', 'premiumExpiresAt', 'split', 'getItem', 'signOut', 'ilike', 'failureReason', 'trim', 'Failed\x20to\x20send\x20password\x20recovery\x20email.', 'timeout', 'source', 'versionTimer', 'removeStateListener', 'local', 'discord_user_id', '[ChessAssist\x20Device]\x20register_device_session\x20RPC\x20failed:', 'username', 'parse', 'user_id=eq.', 'removeListener', 'is_active', 'session', 'discord_connections', 'reason', '[ChessAssist\x20Version]\x20Failed\x20to\x20read\x20manifest\x20version:', 'updatePlatformUsername', '[ChessAssist\x20AuthCoordinator]\x20Failed\x20to\x20load\x20user\x20profile\x20or\x20discord\x20status:', 'create', '\x22\x20and\x20\x22', 'removeChannel', '2500233WWBemD', 'catch', 'getSession', 'open', 'revoke_device_session', 'initPromise', 'toISOString', 'network', 'getOrCreateInstallationId', 'This\x20ChessAssist\x20username\x20is\x20already\x20taken.\x20Please\x20choose\x20another.', 'gender', 'Failed\x20to\x20resend\x20verification\x20email', '_blank', '/verify-email', 'You\x20must\x20be\x20signed\x20in\x20to\x20link\x20Discord.', 'Unable\x20to\x20start\x20Discord\x20connection.', 'enabled', 'chesscom', '[ChessAssist\x20Realtime]\x20Active\x20device\x20session\x20was\x20revoked\x20by\x20another\x20device.', '[ChessAssist\x20AuthCoordinator]\x20Update\x20platform\x20username\x20failed:', 'loadUserProfileAndDiscord', 'function', 'version_config', 'access_token', 'lichess', 'UPDATE', '[ChessAssist\x20AuthCoordinator]\x20Initialization\x20error:', 'Version\x20configuration\x20is\x20unavailable\x20or\x20malformed.\x20Please\x20try\x20again\x20shortly.', 'VITE_VERSION_OUTAGE_GRACE_MS', 'resend', 'cleanupDiscordTabWatcher', 'profiles', 'sendMessage', 'init', '[ChessAssist\x20AuthCoordinator]\x20Network\x20unavailable\x20during\x20init:', 'initializing', 'ready', '5807652BbmbqD', '8940130YKNWAl', 'Session\x20was\x20revoked\x20or\x20another\x20device\x20logged\x20in.', 'published_at', 'url', '[ChessAssist\x20Entitlement]\x20Query\x20failed\x20during\x20session\x20load\x20(failing\x20closed):', 'Failed\x20to\x20update\x20linked\x20username.', 'channel', 'string', 'https://download.chessassist.org', 'is_connected', 'is_username_available', 'update_url', 'valid', 'Username\x20must\x20be\x203-24\x20characters\x20containing\x20only\x20letters,\x20numbers,\x20and\x20underscores.', '/functions/v1/discord-oauth/authorize', '[ChessAssist\x20Entitlement]\x20Verification\x20failed\x20(failing\x20closed):', 'broadcastState', 'ENTITLEMENT_VERIFICATION_FAILED', 'Failed\x20to\x20initialize\x20authentication', 'implicit', '1.0.0', '[ChessAssist\x20AuthCoordinator]\x20Password\x20reset\x20request\x20failed:', 'POST', 'authentication_required', 'order', 'premium_entitlements', 'sessionGeneration', 'AUTH_STATE_CHANGED', 'discord_username', 'updateUrl', 'toLowerCase', 'auth', 'verifyEntitlements', 'connectDiscord', 'installationId', 'release_notes_url', 'getUser', 'register_device_session', 'onUpdated', 'user', 'sessionId', 'remove', 'public', '[ChessAssist\x20StorageAdapter]\x20setItem\x20failed\x20for\x20key\x20\x22', 'Your\x20account\x20was\x20accessed\x20from\x20another\x20device.\x20Session\x20revoked.', '[ChessAssist\x20Device]\x20Transient\x20network\x20error\x20during\x20heartbeat:', 'min', '[ChessAssist\x20Discord]\x20disconnectDiscord\x20failed:', 'UPDATE_REQUIRED', 'postgres_changes', '[ChessAssist\x20AuthCoordinator]\x20Sign\x20up\x20error:', '[ChessAssist\x20Realtime]\x20Failed\x20to\x20subscribe\x20to\x20revocation\x20channel:', 'isExtensionStorageAvailable', 'allowGracePeriod', 'discord_reward_claims', 'new', 'source,\x20expires_at', '1086940WQPliy', 'econn', 'stopRuntimeVersionCheckTimer', 'subscribeToRealtimeRevocation', 'lastError', 'storage', 'premium', 'discord', 'entitlement', 'noopener,noreferrer', 'lichess_username', 'minor', 'fetch', '17721rkoxQv', 'signup', 'prerelease', 'email\x20not\x20confirmed', 'getState', 'version_checking', 'You\x20must\x20be\x20signed\x20in\x20to\x20disconnect\x20Discord.', 'memoryFallback', 'duplicate', 'runInit', 'deviceSession', 'created_at', '3912pqyHAX', 'query', 'broadcastAppLock']; localVar0009 = function () { return localVar0010; }; return localVar0009(); }
+function localVar0009() { const localVar0010 = ['debug', 'startHeartbeatTimer', 'email', 'signIn', 'MALFORMED_VERSION_CONFIG', 'handleDeviceRevocation', '14KRyvUw', 'signInWithPassword', 'Email\x20is\x20still\x20unverified.\x20Please\x20click\x20the\x20confirmation\x20link\x20sent\x20to\x20your\x20inbox.', '9356530ymdKAM', '[OpenChess\x20AuthCoordinator]\x20Sign\x20out\x20error:', 'major', 'mapUser', 'length', 'expires_at', 'chesscomUsername', 'state', 'getManifest', 'claimed_at', 'NETWORK_ERROR', 'patch', 'authorizeUrl', 'subscribe', 'includes', 'stateListeners', 'refreshDiscordStatus', 'stopHeartbeatTimer', 'message', '[OpenChess\x20StorageAdapter]\x20getItem\x20failed\x20for\x20key\x20\x22', 'recoverable_error', 'concat', 'randomUUID', 'object', '[OpenChess\x20Entitlement]\x20Unexpected\x20verification\x20error\x20(failing\x20closed):', 'status', '122781TYjRBg', 'isExactMatch', 'set', 'unsubscribeRealtimeRevocation', 'stringify', '[OpenChess\x20Supabase]\x20VITE_SUPABASE_URL\x20or\x20VITE_SUPABASE_ANON_KEY\x20is\x20missing\x20from\x20environment.', 'latestVersion', '[OpenChess\x20Device]\x20Heartbeat\x20network\x20error:', 'heartbeat_device_session', 'Failed\x20to\x20initiate\x20Discord\x20authorization.', 'scheduleEntitlementExpiryTimer', 'isFinite', 'ensure_user_profile', 'username,\x20chesscom_username,\x20lichess_username,\x20created_at,\x20updated_at', 'replace', 'VITE_HEARTBEAT_INTERVAL_MS', '[OpenChess\x20StorageAdapter]\x20removeItem\x20failed\x20for\x20key\x20\x22', 'complete', 'connected_at', 'heartbeatTimer', 'inst_', 'delete', 'You\x20must\x20be\x20signed\x20in\x20to\x20update\x20linked\x20accounts.', 'onRemoved', 'from', 'LOGOUT', 'CONFIG_ERROR', '/reset-password', 'latest_version,\x20minimum_supported_version,\x20update_url,\x20release_notes_url,\x20enabled', 'error', 'realtimeChannel', 'data', 'identities', 'CONNECTION_REQUIRED', 'boolean', 'resendVerificationEmail', 'stopEntitlementTimer', 'removeItem', 'Sign\x20in\x20failed.\x20No\x20user\x20returned.', 'startRuntimeVersionCheckTimer', 'slice', 'rpc', 'now', 'update_required', 'chesscom_username', 'test', 'An\x20active\x20internet\x20connection\x20is\x20required\x20to\x20verify\x20the\x20installed\x20version.', 'select', 'get', 'CHESSASSIST_APP_LOCKED', '[OpenChess\x20Device]\x20registerDeviceSession\x20error:', 'latest_version', 'tabs', '2UzgyFK', 'user_metadata', '[OpenChess\x20Version]\x20Version\x20check\x20request\x20failed:', 'chessassist_active_device_session', 'discord_user_id,\x20discord_username,\x20connected_at,\x20disconnected_at,\x20is_connected', 'maybeSingle', 'Failed\x20to\x20register\x20active\x20device\x20session.\x20Please\x20try\x20again.', 'updated_at', 'session_id', 'free', 'user_id', 'setItem', 'version', 'runtime', 'Bearer\x20', 'disconnected_at', 'session_revoked', 'already\x20taken', 'updateState', 'addStateListener', 'watchDiscordOAuthTab', 'email_confirmed_at', 'user_', 'entitlementTimer', 'update', 'Username\x20must\x20be\x202-30\x20characters\x20using\x20letters,\x20numbers,\x20underscores,\x20or\x20hyphens.', '[OpenChess\x20AuthCoordinator]\x20Sign\x20in\x20error:', '/functions/v1/discord-oauth/disconnect', 'limit', 'registerDeviceSession', 'email_verification_required', 'VITE_RUNTIME_VERSION_CHECK_MS', 'premiumExpiresAt', 'split', 'getItem', 'signOut', 'ilike', 'failureReason', 'trim', 'Failed\x20to\x20send\x20password\x20recovery\x20email.', 'timeout', 'source', 'versionTimer', 'removeStateListener', 'local', 'discord_user_id', '[OpenChess\x20Device]\x20register_device_session\x20RPC\x20failed:', 'username', 'parse', 'user_id=eq.', 'removeListener', 'is_active', 'session', 'discord_connections', 'reason', '[OpenChess\x20Version]\x20Failed\x20to\x20read\x20manifest\x20version:', 'updatePlatformUsername', '[OpenChess\x20AuthCoordinator]\x20Failed\x20to\x20load\x20user\x20profile\x20or\x20discord\x20status:', 'create', '\x22\x20and\x20\x22', 'removeChannel', '2500233WWBemD', 'catch', 'getSession', 'open', 'revoke_device_session', 'initPromise', 'toISOString', 'network', 'getOrCreateInstallationId', 'This\x20OpenChess\x20username\x20is\x20already\x20taken.\x20Please\x20choose\x20another.', 'gender', 'Failed\x20to\x20resend\x20verification\x20email', '_blank', '/verify-email', 'You\x20must\x20be\x20signed\x20in\x20to\x20link\x20Discord.', 'Unable\x20to\x20start\x20Discord\x20connection.', 'enabled', 'chesscom', '[OpenChess\x20Realtime]\x20Active\x20device\x20session\x20was\x20revoked\x20by\x20another\x20device.', '[OpenChess\x20AuthCoordinator]\x20Update\x20platform\x20username\x20failed:', 'loadUserProfileAndDiscord', 'function', 'version_config', 'access_token', 'lichess', 'UPDATE', '[OpenChess\x20AuthCoordinator]\x20Initialization\x20error:', 'Version\x20configuration\x20is\x20unavailable\x20or\x20malformed.\x20Please\x20try\x20again\x20shortly.', 'VITE_VERSION_OUTAGE_GRACE_MS', 'resend', 'cleanupDiscordTabWatcher', 'profiles', 'sendMessage', 'init', '[OpenChess\x20AuthCoordinator]\x20Network\x20unavailable\x20during\x20init:', 'initializing', 'ready', '5807652BbmbqD', '8940130YKNWAl', 'Session\x20was\x20revoked\x20or\x20another\x20device\x20logged\x20in.', 'published_at', 'url', '[OpenChess\x20Entitlement]\x20Query\x20failed\x20during\x20session\x20load\x20(failing\x20closed):', 'Failed\x20to\x20update\x20linked\x20username.', 'channel', 'string', 'https://download.chessassist.org', 'is_connected', 'is_username_available', 'update_url', 'valid', 'Username\x20must\x20be\x203-24\x20characters\x20containing\x20only\x20letters,\x20numbers,\x20and\x20underscores.', '/functions/v1/discord-oauth/authorize', '[OpenChess\x20Entitlement]\x20Verification\x20failed\x20(failing\x20closed):', 'broadcastState', 'ENTITLEMENT_VERIFICATION_FAILED', 'Failed\x20to\x20initialize\x20authentication', 'implicit', '1.0.0', '[OpenChess\x20AuthCoordinator]\x20Password\x20reset\x20request\x20failed:', 'POST', 'authentication_required', 'order', 'premium_entitlements', 'sessionGeneration', 'AUTH_STATE_CHANGED', 'discord_username', 'updateUrl', 'toLowerCase', 'auth', 'verifyEntitlements', 'connectDiscord', 'installationId', 'release_notes_url', 'getUser', 'register_device_session', 'onUpdated', 'user', 'sessionId', 'remove', 'public', '[OpenChess\x20StorageAdapter]\x20setItem\x20failed\x20for\x20key\x20\x22', 'Your\x20account\x20was\x20accessed\x20from\x20another\x20device.\x20Session\x20revoked.', '[OpenChess\x20Device]\x20Transient\x20network\x20error\x20during\x20heartbeat:', 'min', '[OpenChess\x20Discord]\x20disconnectDiscord\x20failed:', 'UPDATE_REQUIRED', 'postgres_changes', '[OpenChess\x20AuthCoordinator]\x20Sign\x20up\x20error:', '[OpenChess\x20Realtime]\x20Failed\x20to\x20subscribe\x20to\x20revocation\x20channel:', 'isExtensionStorageAvailable', 'allowGracePeriod', 'discord_reward_claims', 'new', 'source,\x20expires_at', '1086940WQPliy', 'econn', 'stopRuntimeVersionCheckTimer', 'subscribeToRealtimeRevocation', 'lastError', 'storage', 'premium', 'discord', 'entitlement', 'noopener,noreferrer', 'lichess_username', 'minor', 'fetch', '17721rkoxQv', 'signup', 'prerelease', 'email\x20not\x20confirmed', 'getState', 'version_checking', 'You\x20must\x20be\x20signed\x20in\x20to\x20disconnect\x20Discord.', 'memoryFallback', 'duplicate', 'runInit', 'deviceSession', 'created_at', '3912pqyHAX', 'query', 'broadcastAppLock']; localVar0009 = function () { return localVar0010; }; return localVar0009(); }
 import { t as localVar0011 } from './vendor-supabase-BHd2GVNw.js';
 import { _ as localVar0012, g as localVar0013, h as localVar0014, m as localVar0015, p as localVar0016, v as localVar0017 } from './premiumService-C4ySviv8.js';
 var O = class {
@@ -31,7 +31,7 @@ var O = class {
                 return localStorage['getItem'](localVar0019);
         }
         catch (localVar0022) {
-            console["debug"]?.("[ChessAssist StorageAdapter] getItem failed for key \""["concat"](localVar0019, '\x22:'), localVar0022);
+            console["debug"]?.("[OpenChess StorageAdapter] getItem failed for key \""["concat"](localVar0019, '\x22:'), localVar0022);
         }
         return this["memoryFallback"]["get"](localVar0019) ?? null;
     }
@@ -48,7 +48,7 @@ var O = class {
             }
         }
         catch (localVar0026) {
-            console["debug"]?.("[ChessAssist StorageAdapter] setItem failed for key \""["concat"](localVar0023, '\x22:'), localVar0026);
+            console["debug"]?.("[OpenChess StorageAdapter] setItem failed for key \""["concat"](localVar0023, '\x22:'), localVar0026);
         }
         this['memoryFallback']['set'](localVar0023, localVar0024);
     }
@@ -65,12 +65,12 @@ var O = class {
             }
         }
         catch (localVar0029) {
-            console["debug"]?.("[ChessAssist StorageAdapter] removeItem failed for key \""["concat"](localVar0027, '\x22:'), localVar0029);
+            console["debug"]?.("[OpenChess StorageAdapter] removeItem failed for key \""["concat"](localVar0027, '\x22:'), localVar0029);
         }
         this["memoryFallback"]["delete"](localVar0027);
     }
 }, h = new O(), A = localVar0012(), b = localVar0013(), p = localVar0015();
-localVar0017() || console['debug']?.("[ChessAssist Supabase] VITE_SUPABASE_URL or VITE_SUPABASE_ANON_KEY is missing from environment.");
+localVar0017() || console['debug']?.("[OpenChess Supabase] VITE_SUPABASE_URL or VITE_SUPABASE_ANON_KEY is missing from environment.");
 var n = localVar0011(A, b, { 'auth': { 'storage': h, 'persistSession': !0x0, 'autoRefreshToken': !0x0, 'detectSessionInUrl': !0x1, 'flowType': "implicit" } }), N = /^v?(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)(?:-((?:0|[1-9]\d*|\d*[a-zA-Z-][0-9a-zA-Z-]*)(?:\.(?:0|[1-9]\d*|\d*[a-zA-Z-][0-9a-zA-Z-]*))*))?(?:\+([0-9a-zA-Z-]+(?:\.[0-9a-zA-Z-]+)*))?$/;
 function y(localVar0030) { const localVar0031 = localVar0001; return !localVar0030 || typeof localVar0030 != "string" ? '' : localVar0030['trim']()["replace"](/^v/i, ''); }
 function localVar0002(localVar0032, localVar0033) { localVar0032 = localVar0032 - 0xbd; const localVar0034 = localVar0009(); let localVar0035 = localVar0034[localVar0032]; return localVar0035; }
@@ -134,29 +134,21 @@ function F() {
         }
     }
     catch (localVar0061) {
-        console["debug"]?.("[ChessAssist Version] Failed to read manifest version:", localVar0061);
+        console["debug"]?.("[OpenChess Version] Failed to read manifest version:", localVar0061);
     }
     return "1.0.0";
 }
+// OpenChess: no version/update checking. The installed build is always current.
 async function v(localVar0062 = {}) {
-    const localVar0063 = localVar0001, localVar0064 = F();
-    try {
-        const { data: localVar0065, error: localVar0066 } = await n['from']("version_config")["select"]("latest_version, minimum_supported_version, update_url, release_notes_url, enabled")['eq']("enabled", !0x0)["order"]("published_at", { 'ascending': !0x1 })["limit"](0x1)['maybeSingle']();
-        if (localVar0066)
-            throw localVar0066;
-        if (!localVar0065 || !localVar0065["latest_version"] || !S(String(localVar0065["latest_version"])))
-            return console["debug"]?.('[ChessAssist\x20Version]\x20Missing\x20or\x20malformed\x20enabled\x20version_config\x20row.'), { 'isCompatible': !0x1, 'isExactMatch': !0x1, 'installedVersion': localVar0064, 'latestVersion': m?.['latestVersion'] || localVar0064, 'updateUrl': localVar0065?.["update_url"] || g, 'error': "MALFORMED_VERSION_CONFIG", 'failureReason': 'CONFIG_ERROR' };
-        const localVar0067 = y(String(localVar0065['latest_version'])), localVar0068 = localVar0065["update_url"] || g, localVar0069 = localVar0065["release_notes_url"] || void 0x0, localVar0070 = P(localVar0064, localVar0067), localVar0071 = { 'isCompatible': localVar0070, 'isExactMatch': localVar0070, 'installedVersion': localVar0064, 'latestVersion': localVar0067, 'updateUrl': localVar0068, 'releaseNotesUrl': localVar0069 };
-        return m = localVar0071, _ = Date["now"](), localVar0071;
-    }
-    catch (localVar0072) {
-        console["debug"]?.("[ChessAssist Version] Version check request failed:", localVar0072);
-        const localVar0073 = M(), localVar0074 = _ > 0x0 && Date['now']() - _ < localVar0073;
-        if (localVar0062["allowGracePeriod"] && m && localVar0074)
-            return m;
-        const localVar0075 = localVar0072 instanceof Error ? localVar0072["message"] : typeof localVar0072 == 'object' && localVar0072 !== null && 'message' in localVar0072 ? String(localVar0072["message"]) : 'NETWORK_ERROR';
-        return { 'isCompatible': !0x1, 'isExactMatch': !0x1, 'installedVersion': localVar0064, 'latestVersion': m?.["latestVersion"] || localVar0064, 'updateUrl': m?.["updateUrl"] || g, 'error': localVar0075 || "NETWORK_ERROR", 'failureReason': "NETWORK_ERROR" };
-    }
+    const localVar0064 = F();
+    const localVar0071 = {
+        'isCompatible': !0x0, 'isExactMatch': !0x0,
+        'installedVersion': localVar0064, 'latestVersion': localVar0064,
+        'updateUrl': '', 'releaseNotesUrl': ''
+    };
+    m = localVar0071;
+    _ = Date["now"]();
+    return localVar0071;
 }
 var w = 'chessassist_installation_id', f = "chessassist_active_device_session", q = localVar0014("VITE_HEARTBEAT_INTERVAL_MS", 0xb4 * 0x3e8), G = localVar0014("VITE_RUNTIME_VERSION_CHECK_MS", 0x384 * 0x3e8);
 function u(localVar0076, localVar0077) {
@@ -190,7 +182,7 @@ var H = class {
     async ["runInit"]() {
         const localVar0092 = localVar0001;
         try {
-            this['updateState']({ 'status': "initializing", 'isLoading': !0x0, 'error': null }), this["updateState"]({ 'status': "version_checking" });
+            this['updateState']({ 'status': "initializing", 'isLoading': !0x0, 'error': null });
             const localVar0093 = await v({ 'allowGracePeriod': !0x1 });
             if (this['state']["version"] = localVar0093, !localVar0093["isExactMatch"])
                 return this["stopEntitlementTimer"](), localVar0093['failureReason'] || localVar0093["error"] ? (this["updateState"]({ 'status': "recoverable_error", 'entitlement': null, 'isLoading': !0x1, 'isAppReady': !0x1, 'error': localVar0093["failureReason"] === "CONFIG_ERROR" ? "Version configuration is unavailable or malformed. Please try again shortly." : 'An\x20active\x20internet\x20connection\x20is\x20required\x20to\x20verify\x20the\x20installed\x20version.' }), this["state"]) : (this["updateState"]({ 'status': "update_required", 'entitlement': null, 'isLoading': !0x1, 'isAppReady': !0x1, 'error': null }), this["broadcastAppLock"]('UPDATE_REQUIRED'), this["state"]);
@@ -222,7 +214,7 @@ var H = class {
             await this['loadUserProfileAndDiscord'](localVar0095["user"]['id']), this["subscribeToRealtimeRevocation"](localVar0095['user']['id']), this['updateState']({ 'status': "ready", 'isAuthenticated': !0x0, 'isAppReady': !0x0, 'isLoading': !0x1, 'error': null }), this["startHeartbeatTimer"](), this["startRuntimeVersionCheckTimer"](), this['broadcastState']();
         }
         catch (localVar0101) {
-            R(localVar0101) ? console["debug"]?.("[ChessAssist AuthCoordinator] Network unavailable during init:", localVar0101) : console["debug"]?.("[ChessAssist AuthCoordinator] Initialization error:", localVar0101), this["updateState"]({ 'status': 'recoverable_error', 'isLoading': !0x1, 'error': u(localVar0101, "Failed to initialize authentication") });
+            R(localVar0101) ? console["debug"]?.("[OpenChess AuthCoordinator] Network unavailable during init:", localVar0101) : console["debug"]?.("[OpenChess AuthCoordinator] Initialization error:", localVar0101), this["updateState"]({ 'status': 'recoverable_error', 'isLoading': !0x1, 'error': u(localVar0101, "Failed to initialize authentication") });
         }
         return this["state"];
     }
@@ -248,7 +240,7 @@ var H = class {
             await this['loadUserProfileAndDiscord'](localVar0107["user"]['id']), this['subscribeToRealtimeRevocation'](localVar0107["user"]['id']), this['updateState']({ 'status': "ready", 'isAuthenticated': !0x0, 'isAppReady': !0x0, 'isLoading': !0x1, 'error': null }), this["startHeartbeatTimer"](), this["startRuntimeVersionCheckTimer"](), this["broadcastState"]();
         }
         catch (localVar0109) {
-            console['debug']?.("[ChessAssist AuthCoordinator] Sign in error:", localVar0109), this["updateState"]({ 'isLoading': !0x1, 'error': u(localVar0109, 'Failed\x20to\x20sign\x20in') });
+            console['debug']?.("[OpenChess AuthCoordinator] Sign in error:", localVar0109), this["updateState"]({ 'isLoading': !0x1, 'error': u(localVar0109, 'Failed\x20to\x20sign\x20in') });
         }
         return this["state"];
     }
@@ -263,7 +255,7 @@ var H = class {
             try {
                 const localVar0117 = await n["rpc"]("is_username_available", { 'p_username': localVar0115 });
                 if (localVar0117 && !localVar0117['error'] && typeof localVar0117["data"] == "boolean" && (localVar0116 = !0x0, !localVar0117["data"]))
-                    throw new Error("This ChessAssist username is already taken. Please choose another.");
+                    throw new Error("This OpenChess username is already taken. Please choose another.");
             }
             catch (localVar0118) {
                 if (u(localVar0118, '')['includes']("already taken"))
@@ -274,20 +266,20 @@ var H = class {
                 if (localVar0119) {
                     const { data: localVar0120 } = await (typeof localVar0119["ilike"] == "function" ? localVar0119['ilike']("username", localVar0115) : localVar0119['eq']("username", localVar0115))["maybeSingle"]();
                     if (localVar0120)
-                        throw new Error("This ChessAssist username is already taken. Please choose another.");
+                        throw new Error("This OpenChess username is already taken. Please choose another.");
                 }
             }
             const { data: localVar0121, error: localVar0122 } = await n["auth"]['signUp']({ 'email': localVar0114, 'password': localVar0111, 'options': { 'emailRedirectTo': ''['concat'](p, "/verify-email"), 'data': { 'username': localVar0115 } } });
             if (localVar0122) {
                 const localVar0123 = (localVar0122["message"] || '')["toLowerCase"]();
-                throw localVar0123['includes']('database\x20error\x20saving\x20new\x20user') || localVar0123["includes"]("duplicate") ? new Error('This\x20ChessAssist\x20username\x20or\x20email\x20is\x20already\x20registered.') : localVar0122;
+                throw localVar0123['includes']('database\x20error\x20saving\x20new\x20user') || localVar0123["includes"]("duplicate") ? new Error('This\x20OpenChess\x20username\x20or\x20email\x20is\x20already\x20registered.') : localVar0122;
             }
             if (localVar0121['user'] && localVar0121["user"]["identities"] && localVar0121["user"]["identities"]["length"] === 0x0)
                 throw new Error('An\x20account\x20with\x20this\x20email\x20already\x20exists.\x20Please\x20sign\x20in.');
             this["updateState"]({ 'status': "email_verification_required", 'user': localVar0121["user"] ? this["mapUser"](localVar0121['user'], localVar0115, !0x1) : null, 'isAuthenticated': !0x1, 'isAppReady': !0x1, 'isLoading': !0x1, 'error': null }), this["broadcastState"]();
         }
         catch (localVar0124) {
-            console["debug"]?.("[ChessAssist AuthCoordinator] Sign up error:", localVar0124), this["updateState"]({ 'isLoading': !0x1, 'error': u(localVar0124, 'Failed\x20to\x20create\x20account') });
+            console["debug"]?.("[OpenChess AuthCoordinator] Sign up error:", localVar0124), this["updateState"]({ 'isLoading': !0x1, 'error': u(localVar0124, 'Failed\x20to\x20create\x20account') });
         }
         return this["state"];
     }
@@ -302,7 +294,7 @@ var H = class {
             await n["auth"]['signOut'](), this["broadcastAppLock"]("LOGOUT"), this["updateState"]({ 'status': "authentication_required", 'user': null, 'deviceSession': null, 'discord': null, 'entitlement': null, 'isAuthenticated': !0x1, 'isAppReady': !0x1, 'isLoading': !0x1, 'error': null });
         }
         catch (localVar0126) {
-            console["debug"]?.("[ChessAssist AuthCoordinator] Sign out error:", localVar0126), this["sessionGeneration"]++, this["stopHeartbeatTimer"](), this["stopRuntimeVersionCheckTimer"](), this["stopEntitlementTimer"](), this["unsubscribeRealtimeRevocation"](), this["cleanupDiscordTabWatcher"]?.(), this['cleanupDiscordTabWatcher'] = null, await h["removeItem"](f), this["broadcastAppLock"]("LOGOUT"), this['updateState']({ 'status': 'authentication_required', 'user': null, 'deviceSession': null, 'discord': null, 'entitlement': null, 'isAuthenticated': !0x1, 'isAppReady': !0x1, 'isLoading': !0x1, 'error': null });
+            console["debug"]?.("[OpenChess AuthCoordinator] Sign out error:", localVar0126), this["sessionGeneration"]++, this["stopHeartbeatTimer"](), this["stopRuntimeVersionCheckTimer"](), this["stopEntitlementTimer"](), this["unsubscribeRealtimeRevocation"](), this["cleanupDiscordTabWatcher"]?.(), this['cleanupDiscordTabWatcher'] = null, await h["removeItem"](f), this["broadcastAppLock"]("LOGOUT"), this['updateState']({ 'status': 'authentication_required', 'user': null, 'deviceSession': null, 'discord': null, 'entitlement': null, 'isAuthenticated': !0x1, 'isAppReady': !0x1, 'isLoading': !0x1, 'error': null });
         }
         return this['state'];
     }
@@ -315,7 +307,7 @@ var H = class {
             return !0x0;
         }
         catch (localVar0130) {
-            return console["debug"]?.('[ChessAssist\x20AuthCoordinator]\x20Resend\x20verification\x20failed:', localVar0130), this["updateState"]({ 'error': u(localVar0130, "Failed to resend verification email") }), !0x1;
+            return console["debug"]?.('[OpenChess\x20AuthCoordinator]\x20Resend\x20verification\x20failed:', localVar0130), this["updateState"]({ 'error': u(localVar0130, "Failed to resend verification email") }), !0x1;
         }
     }
     async ['requestPasswordReset'](localVar0131) {
@@ -329,7 +321,7 @@ var H = class {
             return { 'success': !0x0 };
         }
         catch (localVar0135) {
-            return console['debug']?.("[ChessAssist AuthCoordinator] Password reset request failed:", localVar0135), { 'success': !0x1, 'error': u(localVar0135, "Failed to send password recovery email.") };
+            return console['debug']?.("[OpenChess AuthCoordinator] Password reset request failed:", localVar0135), { 'success': !0x1, 'error': u(localVar0135, "Failed to send password recovery email.") };
         }
     }
     async ['checkVerificationStatus']() {
@@ -360,7 +352,7 @@ var H = class {
             return this["state"]['user'] && (this["state"]["user"] = { ...this["state"]["user"], 'chesscomUsername': localVar0140 === "chesscom" ? localVar0145 : this["state"]["user"]["chesscomUsername"], 'lichessUsername': localVar0140 === "lichess" ? localVar0145 : this["state"]["user"]['lichessUsername'] }, this["broadcastState"]()), { 'success': !0x0 };
         }
         catch (localVar0147) {
-            return console["debug"]?.("[ChessAssist AuthCoordinator] Update platform username failed:", localVar0147), { 'success': !0x1, 'error': u(localVar0147, "Failed to update linked username.") };
+            return console["debug"]?.("[OpenChess AuthCoordinator] Update platform username failed:", localVar0147), { 'success': !0x1, 'error': u(localVar0147, "Failed to update linked username.") };
         }
     }
     async ["connectDiscord"]() {
@@ -383,7 +375,7 @@ var H = class {
             return { 'success': !0x0 };
         }
         catch (localVar0155) {
-            return console["debug"]?.('[ChessAssist\x20Discord]\x20connectDiscord\x20failed:', localVar0155), { 'success': !0x1, 'error': u(localVar0155, "Unable to start Discord connection.") };
+            return console["debug"]?.('[OpenChess\x20Discord]\x20connectDiscord\x20failed:', localVar0155), { 'success': !0x1, 'error': u(localVar0155, "Unable to start Discord connection.") };
         }
     }
     async ['disconnectDiscord']() {
@@ -406,7 +398,7 @@ var H = class {
             return await this["refreshDiscordStatus"](), { 'success': !0x0 };
         }
         catch (localVar0161) {
-            return console["debug"]?.("[ChessAssist Discord] disconnectDiscord failed:", localVar0161), { 'success': !0x1, 'error': u(localVar0161, 'Failed\x20to\x20disconnect\x20Discord\x20account.') };
+            return console["debug"]?.("[OpenChess Discord] disconnectDiscord failed:", localVar0161), { 'success': !0x1, 'error': u(localVar0161, 'Failed\x20to\x20disconnect\x20Discord\x20account.') };
         }
     }
     async ["refreshDiscordStatus"]() { const localVar0162 = localVar0001; return !this["state"]["user"]?.['id'] || this["state"]["status"] !== "ready" ? this['state'] : (await this['loadUserProfileAndDiscord'](this["state"]['user']['id']), this['broadcastState'](), this["getState"]()); }
@@ -429,10 +421,10 @@ var H = class {
         const localVar0177 = localVar0001;
         try {
             const localVar0178 = await this["getOrCreateInstallationId"](), { data: localVar0179, error: localVar0180 } = await n["rpc"]("register_device_session", { 'p_installation_id': localVar0178 });
-            return localVar0180 || !localVar0179 || !localVar0179["session_id"] ? (console['debug']?.("[ChessAssist Device] register_device_session RPC failed:", localVar0180), !0x1) : (this['state']["deviceSession"] = { 'sessionId': localVar0179["session_id"], 'installationId': localVar0178, 'isActive': !0x0, 'lastHeartbeat': new Date()["toISOString"]() }, await h["setItem"](f, JSON["stringify"](this["state"]['deviceSession'])), !0x0);
+            return localVar0180 || !localVar0179 || !localVar0179["session_id"] ? (console['debug']?.("[OpenChess Device] register_device_session RPC failed:", localVar0180), !0x1) : (this['state']["deviceSession"] = { 'sessionId': localVar0179["session_id"], 'installationId': localVar0178, 'isActive': !0x0, 'lastHeartbeat': new Date()["toISOString"]() }, await h["setItem"](f, JSON["stringify"](this["state"]['deviceSession'])), !0x0);
         }
         catch (localVar0181) {
-            return console['debug']?.("[ChessAssist Device] registerDeviceSession error:", localVar0181), !0x1;
+            return console['debug']?.("[OpenChess Device] registerDeviceSession error:", localVar0181), !0x1;
         }
     }
     ['subscribeToRealtimeRevocation'](localVar0182) {
@@ -440,12 +432,12 @@ var H = class {
         this["unsubscribeRealtimeRevocation"]();
         try {
             if (typeof n?.['channel'] == "function") {
-                const localVar0184 = n["channel"]('device_session_revocation_'["concat"](localVar0182))['on']('postgres_changes', { 'event': "UPDATE", 'schema': "public", 'table': 'device_sessions', 'filter': "user_id=eq."["concat"](localVar0182) }, localVar0185 => { const localVar0186 = localVar0183, localVar0187 = this['state']["deviceSession"]?.['sessionId']; localVar0185?.["new"] && localVar0185["new"]['id'] === localVar0187 && localVar0185['new']["is_active"] === !0x1 && (console["debug"]?.("[ChessAssist Realtime] Active device session was revoked by another device."), this["handleDeviceRevocation"]()); }), localVar0188 = localVar0184;
+                const localVar0184 = n["channel"]('device_session_revocation_'["concat"](localVar0182))['on']('postgres_changes', { 'event': "UPDATE", 'schema': "public", 'table': 'device_sessions', 'filter': "user_id=eq."["concat"](localVar0182) }, localVar0185 => { const localVar0186 = localVar0183, localVar0187 = this['state']["deviceSession"]?.['sessionId']; localVar0185?.["new"] && localVar0185["new"]['id'] === localVar0187 && localVar0185['new']["is_active"] === !0x1 && (console["debug"]?.("[OpenChess Realtime] Active device session was revoked by another device."), this["handleDeviceRevocation"]()); }), localVar0188 = localVar0184;
                 typeof localVar0188?.['on'] == "function" && localVar0188['on']("postgres_changes", { 'event': '*', 'schema': 'public', 'table': "premium_entitlements", 'filter': "user_id=eq."["concat"](localVar0182) }, () => { const localVar0189 = localVar0183; this["verifyEntitlements"]()["catch"](() => { }); }), this['realtimeChannel'] = localVar0188?.["subscribe"]?.() ?? localVar0184;
             }
         }
         catch (localVar0190) {
-            console["debug"]?.("[ChessAssist Realtime] Failed to subscribe to revocation channel:", localVar0190);
+            console["debug"]?.("[OpenChess Realtime] Failed to subscribe to revocation channel:", localVar0190);
         }
     }
     ["unsubscribeRealtimeRevocation"]() {
@@ -466,11 +458,11 @@ var H = class {
                 try {
                     const { data: localVar0194, error: localVar0195 } = await n["rpc"]("heartbeat_device_session", { 'p_session_id': this["state"]["deviceSession"]["sessionId"], 'p_installation_id': this["state"]["deviceSession"]["installationId"] });
                     if (localVar0195 && R(localVar0195)) {
-                        console['debug']?.("[ChessAssist Device] Transient network error during heartbeat:", localVar0195);
+                        console['debug']?.("[OpenChess Device] Transient network error during heartbeat:", localVar0195);
                         return;
                     }
                     if (localVar0195 || !localVar0194?.["valid"]) {
-                        console["debug"]?.('[ChessAssist\x20Device]\x20Heartbeat\x20indicated\x20session\x20revocation:', localVar0194?.["reason"]), this["handleDeviceRevocation"]();
+                        console["debug"]?.('[OpenChess\x20Device]\x20Heartbeat\x20indicated\x20session\x20revocation:', localVar0194?.["reason"]), this["handleDeviceRevocation"]();
                         return;
                     }
                     const localVar0196 = this["state"]["entitlement"]?.['expiresAt'];
@@ -480,26 +472,14 @@ var H = class {
                     }
                 }
                 catch (localVar0198) {
-                    console['debug']?.("[ChessAssist Device] Heartbeat network error:", localVar0198);
+                    console['debug']?.("[OpenChess Device] Heartbeat network error:", localVar0198);
                 }
         }, q);
     }
     ["stopHeartbeatTimer"]() { const localVar0199 = localVar0001; this["heartbeatTimer"] && (clearInterval(this["heartbeatTimer"]), this['heartbeatTimer'] = null); }
     ['startRuntimeVersionCheckTimer']() {
-        const localVar0200 = localVar0001;
-        this["stopRuntimeVersionCheckTimer"](), this["versionTimer"] = setInterval(async () => {
-            const localVar0201 = localVar0200;
-            if (this["state"]["status"] !== "ready")
-                return;
-            const localVar0202 = await v({ 'allowGracePeriod': !0x0 });
-            if (!localVar0202["isExactMatch"]) {
-                if (localVar0202["failureReason"] || localVar0202['error']) {
-                    console["debug"]?.('[ChessAssist\x20Version]\x20Runtime\x20version\x20outage\x20grace\x20period\x20expired.\x20Locking\x20temporarily.'), this["sessionGeneration"]++, this['stopHeartbeatTimer'](), this["stopRuntimeVersionCheckTimer"](), this["stopEntitlementTimer"](), this["updateState"]({ 'status': "recoverable_error", 'entitlement': null, 'isAppReady': !0x1, 'version': localVar0202, 'error': 'Unable\x20to\x20reach\x20version\x20service.\x20Please\x20check\x20your\x20internet\x20connection.' }), this["broadcastAppLock"]("CONNECTION_REQUIRED");
-                    return;
-                }
-                console["debug"]?.('[ChessAssist\x20Version]\x20New\x20version\x20detected\x20during\x20runtime.\x20Locking\x20app.'), this["sessionGeneration"]++, this["stopHeartbeatTimer"](), this['stopRuntimeVersionCheckTimer'](), this["stopEntitlementTimer"](), this["updateState"]({ 'status': 'update_required', 'entitlement': null, 'isAppReady': !0x1, 'version': localVar0202 }), this["broadcastAppLock"]("UPDATE_REQUIRED");
-            }
-        }, G);
+        // OpenChess: no periodic version checks or update lockouts.
+        this["stopRuntimeVersionCheckTimer"]();
     }
     ['stopRuntimeVersionCheckTimer']() { const localVar0203 = localVar0001; this['versionTimer'] && (clearInterval(this["versionTimer"]), this["versionTimer"] = null); }
     ['stopEntitlementTimer']() { const localVar0204 = localVar0001; this["entitlementTimer"] && (clearTimeout(this['entitlementTimer']), this["entitlementTimer"] = null); }
@@ -524,7 +504,7 @@ var H = class {
         try {
             const { data: localVar0214, error: localVar0215 } = await n["from"]("premium_entitlements")["select"]("source, expires_at")['eq']('user_id', localVar0212)['order']("expires_at", { 'ascending': !0x1 })['limit'](0x1)['maybeSingle']();
             if (localVar0215) {
-                console["debug"]?.("[ChessAssist Entitlement] Verification failed (failing closed):", localVar0215), this["stopEntitlementTimer"]();
+                console["debug"]?.("[OpenChess Entitlement] Verification failed (failing closed):", localVar0215), this["stopEntitlementTimer"]();
                 const localVar0216 = { ...this['state']["user"], 'plan': "free" };
                 return this["updateState"]({ 'user': localVar0216, 'entitlement': { 'isPremium': !0x1, 'verified': !0x1, 'checkedAt': localVar0213, 'verificationError': u(localVar0215, 'ENTITLEMENT_VERIFICATION_FAILED') } }), this['getState']();
             }
@@ -532,7 +512,7 @@ var H = class {
             localVar0218 ? this['scheduleEntitlementExpiryTimer'](localVar0214?.["expires_at"]) : this['stopEntitlementTimer'](), this['updateState']({ 'user': localVar0220, 'entitlement': localVar0219, 'discord': this["state"]["discord"] ? { ...this["state"]["discord"], 'premiumExpiresAt': localVar0214?.["expires_at"] ?? this["state"]["discord"]["premiumExpiresAt"] } : this['state']['discord'] });
         }
         catch (localVar0221) {
-            console["debug"]?.("[ChessAssist Entitlement] Unexpected verification error (failing closed):", localVar0221), this['stopEntitlementTimer']();
+            console["debug"]?.("[OpenChess Entitlement] Unexpected verification error (failing closed):", localVar0221), this['stopEntitlementTimer']();
             const localVar0222 = { ...this["state"]['user'], 'plan': "free" };
             this["updateState"]({ 'user': localVar0222, 'entitlement': { 'isPremium': !0x1, 'verified': !0x1, 'checkedAt': localVar0213, 'verificationError': u(localVar0221, 'ENTITLEMENT_VERIFICATION_FAILED') } });
         }
@@ -552,7 +532,7 @@ var H = class {
             const { data: { user: localVar0229 } } = await n["auth"]["getUser"](), { data: localVar0230 } = await n["from"]("discord_connections")["select"]("discord_user_id, discord_username, connected_at, disconnected_at, is_connected")['eq']("user_id", localVar0224)["order"]("connected_at", { 'ascending': !0x1 })["limit"](0x1)["maybeSingle"](), { data: localVar0231 } = await n["from"]("discord_reward_claims")["select"]("claimed_at")['eq']("user_id", localVar0224)['maybeSingle'](), { data: localVar0232, error: localVar0233 } = await n["from"]("premium_entitlements")['select']("source, expires_at")['eq']("user_id", localVar0224)['order']("expires_at", { 'ascending': !0x1 })['limit'](0x1)["maybeSingle"]();
             let localVar0234 = !0x1;
             if (localVar0233)
-                console["debug"]?.("[ChessAssist Entitlement] Query failed during session load (failing closed):", localVar0233), this["stopEntitlementTimer"](), this["state"]["entitlement"] = { 'isPremium': !0x1, 'verified': !0x1, 'checkedAt': localVar0226, 'verificationError': u(localVar0233, "ENTITLEMENT_VERIFICATION_FAILED") };
+                console["debug"]?.("[OpenChess Entitlement] Query failed during session load (failing closed):", localVar0233), this["stopEntitlementTimer"](), this["state"]["entitlement"] = { 'isPremium': !0x1, 'verified': !0x1, 'checkedAt': localVar0226, 'verificationError': u(localVar0233, "ENTITLEMENT_VERIFICATION_FAILED") };
             else {
                 const localVar0235 = localVar0232?.["expires_at"] ? Date["parse"](localVar0232["expires_at"]) : 0x0;
                 localVar0234 = !!(Number['isFinite'](localVar0235) && localVar0235 > Date["now"]()), this["state"]["entitlement"] = { 'isPremium': localVar0234, 'verified': !0x0, 'source': localVar0232?.["source"] ?? null, 'expiresAt': localVar0232?.['expires_at'] ?? null, 'checkedAt': localVar0226, 'verificationError': null }, localVar0234 ? this["scheduleEntitlementExpiryTimer"](localVar0232?.["expires_at"]) : this["stopEntitlementTimer"]();
@@ -560,7 +540,7 @@ var H = class {
             localVar0229 && (this["state"]["user"] = this["mapUser"](localVar0229, localVar0227?.["username"], !0x0, localVar0227, localVar0234)), this["state"]['discord'] = { 'isConnected': !!localVar0230?.["is_connected"], 'discordUserId': localVar0230?.["discord_user_id"], 'discordUsername': localVar0230?.["discord_username"], 'connectedAt': localVar0230?.['connected_at'], 'disconnectedAt': localVar0230?.["disconnected_at"], 'rewardClaimed': !!localVar0231, 'premiumExpiresAt': localVar0232?.["expires_at"] };
         }
         catch (localVar0236) {
-            console["debug"]?.("[ChessAssist AuthCoordinator] Failed to load user profile or discord status:", localVar0236), this["stopEntitlementTimer"](), this['state']['entitlement'] = { 'isPremium': !0x1, 'verified': !0x1, 'checkedAt': localVar0226, 'verificationError': u(localVar0236, "ENTITLEMENT_VERIFICATION_FAILED") }, this["state"]["user"] && (this['state']["user"] = { ...this["state"]["user"], 'plan': 'free' });
+            console["debug"]?.("[OpenChess AuthCoordinator] Failed to load user profile or discord status:", localVar0236), this["stopEntitlementTimer"](), this['state']['entitlement'] = { 'isPremium': !0x1, 'verified': !0x1, 'checkedAt': localVar0226, 'verificationError': u(localVar0236, "ENTITLEMENT_VERIFICATION_FAILED") }, this["state"]["user"] && (this['state']["user"] = { ...this["state"]["user"], 'plan': 'free' });
         }
     }
     ["mapUser"](localVar0237, localVar0238, localVar0239 = !0x1, localVar0240, localVar0241 = !0x1) { const localVar0242 = localVar0001, localVar0243 = localVar0240?.["username"] || localVar0238 || localVar0237["user_metadata"]?.['username'] || "user_" + localVar0237['id']["slice"](0x0, 0x8), localVar0244 = new Date()["toISOString"](); return { 'id': localVar0237['id'], 'email': localVar0237["email"] || '', 'username': localVar0243, 'chesscomUsername': localVar0240?.["chesscom_username"] ?? null, 'lichessUsername': localVar0240?.["lichess_username"] ?? null, 'joinedAt': localVar0240?.["created_at"] || localVar0237["created_at"] || localVar0244, 'createdAt': localVar0240?.['created_at'] || localVar0237['created_at'] || localVar0244, 'updatedAt': localVar0240?.['updated_at'] || localVar0237["updated_at"] || localVar0244, 'isVerified': localVar0239, 'plan': localVar0241 ? 'premium' : "free", 'dob': localVar0237["user_metadata"]?.['dob'], 'gender': localVar0237["user_metadata"]?.["gender"] }; }

@@ -17,7 +17,7 @@ function localVar0004(localVar0009, localVar0010) { localVar0009 = localVar0009 
 import { a as localVar0013 } from './rolldown-runtime-CSytR4sT.js';
 import { a as localVar0014, i as localVar0015 } from './vendor-motion-D-dcs_9n.js';
 import { t as localVar0016 } from './vendor-react-BIwrJNxz.js';
-function localVar0008() { const localVar0017 = ['addListener', 'runtime', 'init', 'getState', '937179DGzSzq', '45459qdrsLe', '17644egFCDc', '584TWmhEk', '[ChessAssist\x20AuthProvider]\x20Background\x20messaging\x20fallback:', 'debug', 'AUTH_RESET_PASSWORD', 'object', 'success', 'connectDiscord', 'signOut', 'signUp', 'disconnectDiscord', 'AUTH_VERIFY_PREMIUM', 'jsx', '1165esaNeq', 'resendVerificationEmail', 'signIn', 'AUTH_CHECK_DISCORD_STATUS', 'AUTH_STATE_CHANGED', 'useState', 'lastError', 'sendMessage', '16445QtQDaZ', 'Provider', 'react.memo_cache_sentinel', 'onMessage', 'payload', 'message', '155446yxSgKm', 'removeListener', 'AUTH_SIGN_OUT', 'refreshDiscordStatus', '18333KrfAfn', '340jZofNQ', 'type', 'requestPasswordReset', 'checkVerificationStatus', 'AUTH_SIGN_UP', 'for', '902760NhCXRD', 'then', 'AUTH_RESEND_VERIFICATION', 'AUTH_GET_STATE', 'AUTH_CHECK_VERIFICATION', 'useEffect', 'AUTH_CONNECT_DISCORD']; localVar0008 = function () { return localVar0017; }; return localVar0008(); }
+function localVar0008() { const localVar0017 = ['addListener', 'runtime', 'init', 'getState', '937179DGzSzq', '45459qdrsLe', '17644egFCDc', '584TWmhEk', '[OpenChess\x20AuthProvider]\x20Background\x20messaging\x20fallback:', 'debug', 'AUTH_RESET_PASSWORD', 'object', 'success', 'connectDiscord', 'signOut', 'signUp', 'disconnectDiscord', 'AUTH_VERIFY_PREMIUM', 'jsx', '1165esaNeq', 'resendVerificationEmail', 'signIn', 'AUTH_CHECK_DISCORD_STATUS', 'AUTH_STATE_CHANGED', 'useState', 'lastError', 'sendMessage', '16445QtQDaZ', 'Provider', 'react.memo_cache_sentinel', 'onMessage', 'payload', 'message', '155446yxSgKm', 'removeListener', 'AUTH_SIGN_OUT', 'refreshDiscordStatus', '18333KrfAfn', '340jZofNQ', 'type', 'requestPasswordReset', 'checkVerificationStatus', 'AUTH_SIGN_UP', 'for', '902760NhCXRD', 'then', 'AUTH_RESEND_VERIFICATION', 'AUTH_GET_STATE', 'AUTH_CHECK_VERIFICATION', 'useEffect', 'AUTH_CONNECT_DISCORD']; localVar0008 = function () { return localVar0017; }; return localVar0008(); }
 import { n as localVar0018 } from './useAuth-GRNrT3ca.js';
 import { t as localVar0019 } from './authCoordinator-rMfpGk65.js';
 import { p as localVar0020 } from './premiumService-C4ySviv8.js';
@@ -28,7 +28,7 @@ function o(localVar0021) {
         typeof chrome < 'u' && chrome?.["runtime"]?.["sendMessage"] ? chrome["runtime"]['sendMessage'](localVar0021, localVar0024 => {
             const localVar0025 = localVar0023;
             if (chrome["runtime"]["lastError"]) {
-                console["debug"]?.("[ChessAssist AuthProvider] Background messaging fallback:", chrome['runtime']["lastError"]["message"]), localVar0022(localVar0024);
+                console["debug"]?.("[OpenChess AuthProvider] Background messaging fallback:", chrome['runtime']["lastError"]["message"]), localVar0022(localVar0024);
                 return;
             }
             localVar0022(localVar0024);

@@ -13505,7 +13505,7 @@
                 }
             }
             catch (localVar6768) {
-                console["debug"]?.('[ChessAssist\x20Storage]\x20Error\x20getting\x20key\x20\x22'["concat"](localVar6766, '\x22:'), localVar6768);
+                console["debug"]?.('[OpenChess\x20Storage]\x20Error\x20getting\x20key\x20\x22'["concat"](localVar6766, '\x22:'), localVar6768);
             }
             return null;
         },
@@ -13520,7 +13520,7 @@
                 typeof localStorage < 'u' && localStorage["setItem"](localVar6769, JSON["stringify"](localVar6770));
             }
             catch (localVar6771) {
-                console['debug']?.("[ChessAssist Storage] Error setting key \""["concat"](localVar6769, '\x22:'), localVar6771);
+                console['debug']?.("[OpenChess Storage] Error setting key \""["concat"](localVar6769, '\x22:'), localVar6771);
             }
             typeof window < 'u' && window["dispatchEvent"] && window["dispatchEvent"](new CustomEvent("chessassist:storage", {
                 'detail': {
@@ -13537,7 +13537,7 @@
                 typeof localStorage < 'u' && localStorage["removeItem"](localVar6772);
             }
             catch (localVar6773) {
-                console['debug']?.('[ChessAssist\x20Storage]\x20Error\x20removing\x20key\x20\x22'["concat"](localVar6772, '\x22:'), localVar6773);
+                console['debug']?.('[OpenChess\x20Storage]\x20Error\x20removing\x20key\x20\x22'["concat"](localVar6772, '\x22:'), localVar6773);
             }
             typeof window < 'u' && window["dispatchEvent"] && window["dispatchEvent"](new CustomEvent('chessassist:storage', {
                 'detail': {
@@ -13858,7 +13858,7 @@
                     localVar6902["current"] = !0x0;
                 }
             })["catch"](localVar6907 => {
-                console["debug"]?.("[ChessAssist Settings] Failed to load settings from storage:", localVar6907), localVar6904 && (localVar6902["current"] = !0x0);
+                console["debug"]?.("[OpenChess Settings] Failed to load settings from storage:", localVar6907), localVar6904 && (localVar6902["current"] = !0x0);
             });
             const localVar6908 = localVar6765["onKeyChanged"](localVar6882, localVar6909 => {
                 if (!localVar6904 || !localVar6909)
@@ -13876,7 +13876,7 @@
                 return;
             const localVar6912 = JSON["stringify"](localVar6900);
             localVar6912 !== localVar6903["current"] && (localVar6903["current"] = localVar6912, localVar6765["set"](localVar6882, localVar6900)["catch"](localVar6913 => {
-                console["debug"]?.("[ChessAssist Settings] Failed to persist settings:", localVar6913);
+                console["debug"]?.("[OpenChess Settings] Failed to persist settings:", localVar6913);
             }));
         }, [localVar6900]);
         const localVar6914 = (0x0, localVar3220["useMemo"])(() => localVar6869(localVar6900, localVar6897), [localVar6900, localVar6897]), localVar6915 = (0x0, localVar3220['useCallback'])(localVar6916 => {
@@ -19334,13 +19334,13 @@
         localVar9431 ? localVar9426(localVar9431) : localVar9412(localVar9407);
     }
     var localVar9432 = 0xe10 * 0x3e8, localVar9433 = "chessassist:match-ended", localVar9434 = [{
-            'id': "layout-tip", 'category': "TIP", 'title': "Make it yours", 'text': "Drag, pin, reorder — ChessAssist's panel sections snap where you want them.", 'actionLabel': "Edit my layout", 'color': "#10b981", 'categoryColor': "#6ee7b7"
+            'id': "layout-tip", 'category': "TIP", 'title': "Make it yours", 'text': "Drag, pin, reorder — OpenChess's panel sections snap where you want them.", 'actionLabel': "Edit my layout", 'color': "#10b981", 'categoryColor': "#6ee7b7"
         },
         {
             'id': "engine-tip", 'category': 'TIP', 'title': 'Choose\x20your\x20engine', 'text': "Choose the analysis experience that best suits your preferences.", 'actionLabel': "Pick my engine", 'color': "#10b981", 'categoryColor': "#6ee7b7"
         }
     ], localVar9435 = {
-        'id': "match-ended-tip", 'category': "GAME COMPLETE", 'title': 'Learn\x20from\x20your\x20last\x20game', 'text': "Analyse this match on the ChessAssist dashboard for free and improve your opening knowledge.", 'actionLabel': "Analyse my match", 'color': "#10b981", 'categoryColor': "#6ee7b7", 'onAction': () => {
+        'id': "match-ended-tip", 'category': "GAME COMPLETE", 'title': 'Learn\x20from\x20your\x20last\x20game', 'text': "Analyse this match on the OpenChess dashboard for free and improve your opening knowledge.", 'actionLabel': "Analyse my match", 'color': "#10b981", 'categoryColor': "#6ee7b7", 'onAction': () => {
         }
     };
     function localVar9436(localVar9437) {
@@ -19583,7 +19583,7 @@
             };
         }
         catch (localVar9494) {
-            return console['debug']?.("[ChessAssist Streamer] Error enabling streamer mode:", localVar9494), localVar9114(!0x1), {
+            return console['debug']?.("[OpenChess Streamer] Error enabling streamer mode:", localVar9494), localVar9114(!0x1), {
                 'success': !0x1, 'error': localVar9494 instanceof Error ? localVar9494['message'] : 'Unknown\x20communication\x20error'
             };
         }
@@ -19596,7 +19596,7 @@
                 });
             }
             catch (localVar9496) {
-                console["debug"]?.("[ChessAssist Streamer] Error sending disable notification:", localVar9496);
+                console["debug"]?.("[OpenChess Streamer] Error sending disable notification:", localVar9496);
             }
     }
     function localVar9497(localVar9498, localVar9499 = !0x1) {
@@ -21266,7 +21266,7 @@
                         'className': 'h-[48px]\x20flex\x20items-center\x20justify-between\x20px-4\x20border-b\x20border-white/[0.055]\x20shrink-0', 'children': [(0x0, localVar6028['jsxs'])("div", {
                                 'className': "flex items-center gap-[8px]", 'children': [(0x0, localVar6028["jsxs"])('div', {
                                         'className': "w-[22px] h-[22px] flex items-center justify-center rounded-[6px] overflow-hidden", 'children': [(0x0, localVar6028["jsx"])("img", {
-                                                'src': localVar9931, 'alt': "ChessAssist", 'className': "w-[22px] h-[22px] object-contain"
+                                                'src': localVar9931, 'alt': "OpenChess", 'className': "w-[22px] h-[22px] object-contain"
                                             }), '\x20']
                                     }), (0x0, localVar6028["jsxs"])("div", {
                                         'className': "text-[15px] font-bold tracking-[-0.25px] text-white", 'children': ["Chess", (0x0, localVar6028["jsx"])("span", {
@@ -21453,7 +21453,7 @@
                                             'className': "flex items-center gap-1.5", 'children': [(0x0, localVar6028["jsxs"])("span", {
                                                     'className': "text-[13px] font-bold text-white truncate", 'children': ['@', localVar9994['username']]
                                                 }), (0x0, localVar6028["jsxs"])("span", {
-                                                    'className': "inline-flex items-center gap-0.5 rounded bg-white/5 px-1.5 py-0.5 text-[9px] font-semibold text-zinc-400 border border-white/10 shrink-0", 'title': "ChessAssist username is immutable", 'children': [(0x0, localVar6028["jsx"])(localVar7017, {
+                                                    'className': "inline-flex items-center gap-0.5 rounded bg-white/5 px-1.5 py-0.5 text-[9px] font-semibold text-zinc-400 border border-white/10 shrink-0", 'title': "OpenChess username is immutable", 'children': [(0x0, localVar6028["jsx"])(localVar7017, {
                                                             'size': 0x9
                                                         }), "Username"]
                                                 })]
@@ -22022,7 +22022,7 @@
     function localVar10135({ size: localVar10136 = 'md', showText: localVar10137 = !0x0, accentColor: localVar10138 = "#fed39a" }) {
         return (0x0, localVar6028["jsxs"])("div", {
             'className': "flex flex-col items-center", 'children': [(0x0, localVar6028["jsx"])('img', {
-                    'src': localVar9931, 'alt': "ChessAssist", 'className': ''["concat"]({
+                    'src': localVar9931, 'alt': "OpenChess", 'className': ''["concat"]({
                         'sm': 'w-7\x20h-7', 'md': "w-[68px] h-[68px]", 'lg': "w-20 h-20"
                     }[localVar10136], '\x20object-contain')
                 }), localVar10137 && (0x0, localVar6028["jsxs"])('h1', {
@@ -22056,7 +22056,7 @@
             'href': localVar9486, 'target': '_blank', 'rel': "noopener noreferrer", 'className': "\n        w-full h-[44px]\n        rounded-xl border border-[#2D3170]\n        bg-[#1A1D45]\n        text-white font-semibold\n        flex items-center justify-center gap-2\n        transition-all duration-300\n        hover:bg-[#232866] hover:border-[#4C63FF]\n        hover:shadow-[0_0_0_1px_rgba(76,99,255,0.25),0_8px_24px_rgba(76,99,255,0.22)]\n        hover:-translate-y-[1px]\n      ", 'children': [(0x0, localVar6028["jsx"])(localVar10139, {}), "Join Discord server"]
         });
     }
-    function localVar10143({ message: localVar10144 = "Initializing ChessAssist..." }) {
+    function localVar10143({ message: localVar10144 = "Initializing OpenChess..." }) {
         return (0x0, localVar6028["jsx"])('div', {
             'className': "h-[calc(100vh-92px)] w-[400px]", 'children': (0x0, localVar6028["jsx"])(localVar6753["div"], {
                 'initial': {
@@ -22085,7 +22085,7 @@
                             'className': "relative flex items-center justify-center mb-5", 'children': [(0x0, localVar6028["jsx"])("div", {
                                     'className': "absolute inset-[-12px] rounded-full bg-[#fed39a]/10 blur-xl pointer-events-none"
                                 }), (0x0, localVar6028["jsx"])("img", {
-                                    'src': localVar9931, 'alt': "ChessAssist", 'width': 0x34, 'height': 0x34, 'className': "h-[52px] w-[52px] object-contain relative z-10"
+                                    'src': localVar9931, 'alt': "OpenChess", 'width': 0x34, 'height': 0x34, 'className': "h-[52px] w-[52px] object-contain relative z-10"
                                 })]
                         }), (0x0, localVar6028["jsxs"])("div", {
                             'className': "text-[20px] font-bold tracking-tight text-white mb-3", 'children': ["Chess", (0x0, localVar6028["jsx"])("span", {
@@ -22246,7 +22246,7 @@
                     }), (0x0, localVar6028["jsx"])('h2', {
                         'className': 'text-lg\x20font-bold\x20mb-2', 'children': "Connection Required"
                     }), (0x0, localVar6028["jsx"])('p', {
-                        'className': 'text-sm\x20text-zinc-400\x20max-w-[320px]\x20mb-6\x20leading-relaxed', 'children': "An active internet connection is required to verify the installed version and initialize ChessAssist."
+                        'className': 'text-sm\x20text-zinc-400\x20max-w-[320px]\x20mb-6\x20leading-relaxed', 'children': "An active internet connection is required to verify the installed version and initialize OpenChess."
                     }), (0x0, localVar6028['jsx'])("button", {
                         'onClick': () => localVar10156(), 'className': "px-5 py-2.5 bg-[#894e40] hover:bg-[#a66150] text-white text-xs font-semibold rounded-lg transition-colors cursor-pointer", 'children': "Retry Connection"
                     })]
@@ -28904,7 +28904,7 @@
                     return localStorage["getItem"](localVar12693);
             }
             catch (localVar12695) {
-                console["debug"]?.("[ChessAssist StorageAdapter] getItem failed for key \""["concat"](localVar12693, '\x22:'), localVar12695);
+                console["debug"]?.("[OpenChess StorageAdapter] getItem failed for key \""["concat"](localVar12693, '\x22:'), localVar12695);
             }
             return this["memoryFallback"]["get"](localVar12693) ?? null;
         }
@@ -28922,7 +28922,7 @@
                 }
             }
             catch (localVar12698) {
-                console['debug']?.("[ChessAssist StorageAdapter] setItem failed for key \""["concat"](localVar12696, '\x22:'), localVar12698);
+                console['debug']?.("[OpenChess StorageAdapter] setItem failed for key \""["concat"](localVar12696, '\x22:'), localVar12698);
             }
             this["memoryFallback"]["set"](localVar12696, localVar12697);
         }
@@ -28938,12 +28938,12 @@
                 }
             }
             catch (localVar12700) {
-                console["debug"]?.("[ChessAssist StorageAdapter] removeItem failed for key \""["concat"](localVar12699, '\x22:'), localVar12700);
+                console["debug"]?.("[OpenChess StorageAdapter] removeItem failed for key \""["concat"](localVar12699, '\x22:'), localVar12700);
             }
             this['memoryFallback']["delete"](localVar12699);
         }
     }, localVar12701 = new localVar12692(), localVar12702 = localVar6810(), localVar12703 = localVar6811(), localVar12704 = localVar6813();
-    localVar6812() || console['debug']?.("[ChessAssist Supabase] VITE_SUPABASE_URL or VITE_SUPABASE_ANON_KEY is missing from environment.");
+    localVar6812() || console['debug']?.("[OpenChess Supabase] VITE_SUPABASE_URL or VITE_SUPABASE_ANON_KEY is missing from environment.");
     var localVar12705 = localVar12685(localVar12702, localVar12703, {
         'auth': {
             'storage': localVar12701, 'persistSession': !0x0, 'autoRefreshToken': !0x0, 'detectSessionInUrl': !0x1, 'flowType': 'implicit'
@@ -29017,7 +29017,7 @@
             }
         }
         catch (localVar12739) {
-            console["debug"]?.("[ChessAssist Version] Failed to read manifest version:", localVar12739);
+            console["debug"]?.("[OpenChess Version] Failed to read manifest version:", localVar12739);
         }
         return '1.0.0';
     }
@@ -29142,7 +29142,7 @@
                 }), this["startHeartbeatTimer"](), this["startRuntimeVersionCheckTimer"](), this["broadcastState"]();
             }
             catch (localVar12776) {
-                localVar12762(localVar12776) ? console["debug"]?.("[ChessAssist AuthCoordinator] Network unavailable during init:", localVar12776) : console["debug"]?.("[ChessAssist AuthCoordinator] Initialization error:", localVar12776), this["updateState"]({
+                localVar12762(localVar12776) ? console["debug"]?.("[OpenChess AuthCoordinator] Network unavailable during init:", localVar12776) : console["debug"]?.("[OpenChess AuthCoordinator] Initialization error:", localVar12776), this["updateState"]({
                     'status': "recoverable_error", 'isLoading': !0x1, 'error': localVar12758(localVar12776, 'Failed\x20to\x20initialize\x20authentication')
                 });
             }
@@ -29188,7 +29188,7 @@
                 }), this["startHeartbeatTimer"](), this["startRuntimeVersionCheckTimer"](), this["broadcastState"]();
             }
             catch (localVar12783) {
-                console["debug"]?.("[ChessAssist AuthCoordinator] Sign in error:", localVar12783), this["updateState"]({
+                console["debug"]?.("[OpenChess AuthCoordinator] Sign in error:", localVar12783), this["updateState"]({
                     'isLoading': !0x1, 'error': localVar12758(localVar12783, "Failed to sign in")
                 });
             }
@@ -29208,7 +29208,7 @@
                         'p_username': localVar12788
                     });
                     if (localVar12790 && !localVar12790["error"] && typeof localVar12790["data"] == "boolean" && (localVar12789 = !0x0, !localVar12790["data"]))
-                        throw new Error("This ChessAssist username is already taken. Please choose another.");
+                        throw new Error("This OpenChess username is already taken. Please choose another.");
                 }
                 catch (localVar12791) {
                     if (localVar12758(localVar12791, '')["includes"]("already taken"))
@@ -29219,7 +29219,7 @@
                     if (localVar12792) {
                         const { data: localVar12793 } = await (typeof localVar12792["ilike"] == "function" ? localVar12792['ilike']("username", localVar12788) : localVar12792['eq']("username", localVar12788))["maybeSingle"]();
                         if (localVar12793)
-                            throw new Error('This\x20ChessAssist\x20username\x20is\x20already\x20taken.\x20Please\x20choose\x20another.');
+                            throw new Error('This\x20OpenChess\x20username\x20is\x20already\x20taken.\x20Please\x20choose\x20another.');
                     }
                 }
                 const { data: localVar12794, error: localVar12795 } = await localVar12705['auth']["signUp"]({
@@ -29231,7 +29231,7 @@
                 });
                 if (localVar12795) {
                     const localVar12796 = (localVar12795["message"] || '')["toLowerCase"]();
-                    throw localVar12796['includes']("database error saving new user") || localVar12796["includes"]("duplicate") ? new Error("This ChessAssist username or email is already registered.") : localVar12795;
+                    throw localVar12796['includes']("database error saving new user") || localVar12796["includes"]("duplicate") ? new Error("This OpenChess username or email is already registered.") : localVar12795;
                 }
                 if (localVar12794["user"] && localVar12794["user"]["identities"] && localVar12794['user']["identities"]["length"] === 0x0)
                     throw new Error("An account with this email already exists. Please sign in.");
@@ -29240,7 +29240,7 @@
                 }), this["broadcastState"]();
             }
             catch (localVar12797) {
-                console["debug"]?.("[ChessAssist AuthCoordinator] Sign up error:", localVar12797), this['updateState']({
+                console["debug"]?.("[OpenChess AuthCoordinator] Sign up error:", localVar12797), this['updateState']({
                     'isLoading': !0x1, 'error': localVar12758(localVar12797, "Failed to create account")
                 });
             }
@@ -29263,7 +29263,7 @@
                 });
             }
             catch (localVar12798) {
-                console['debug']?.("[ChessAssist AuthCoordinator] Sign out error:", localVar12798), this["sessionGeneration"]++, this["stopHeartbeatTimer"](), this["stopRuntimeVersionCheckTimer"](), this["stopEntitlementTimer"](), this["unsubscribeRealtimeRevocation"](), this['cleanupDiscordTabWatcher']?.(), this["cleanupDiscordTabWatcher"] = null, await localVar12701['removeItem'](localVar12755), this["broadcastAppLock"]("LOGOUT"), this["updateState"]({
+                console['debug']?.("[OpenChess AuthCoordinator] Sign out error:", localVar12798), this["sessionGeneration"]++, this["stopHeartbeatTimer"](), this["stopRuntimeVersionCheckTimer"](), this["stopEntitlementTimer"](), this["unsubscribeRealtimeRevocation"](), this['cleanupDiscordTabWatcher']?.(), this["cleanupDiscordTabWatcher"] = null, await localVar12701['removeItem'](localVar12755), this["broadcastAppLock"]("LOGOUT"), this["updateState"]({
                     'status': 'authentication_required', 'user': null, 'deviceSession': null, 'discord': null, 'entitlement': null, 'isAuthenticated': !0x1, 'isAppReady': !0x1, 'isLoading': !0x1, 'error': null
                 });
             }
@@ -29281,7 +29281,7 @@
                 return !0x0;
             }
             catch (localVar12801) {
-                return console["debug"]?.("[ChessAssist AuthCoordinator] Resend verification failed:", localVar12801), this["updateState"]({
+                return console["debug"]?.("[OpenChess AuthCoordinator] Resend verification failed:", localVar12801), this["updateState"]({
                     'error': localVar12758(localVar12801, 'Failed\x20to\x20resend\x20verification\x20email')
                 }), !0x1;
             }
@@ -29303,7 +29303,7 @@
                 };
             }
             catch (localVar12805) {
-                return console["debug"]?.('[ChessAssist\x20AuthCoordinator]\x20Password\x20reset\x20request\x20failed:', localVar12805), {
+                return console["debug"]?.('[OpenChess\x20AuthCoordinator]\x20Password\x20reset\x20request\x20failed:', localVar12805), {
                     'success': !0x1, 'error': localVar12758(localVar12805, "Failed to send password recovery email.")
                 };
             }
@@ -29354,7 +29354,7 @@
                 };
             }
             catch (localVar12815) {
-                return console["debug"]?.("[ChessAssist AuthCoordinator] Update platform username failed:", localVar12815), {
+                return console["debug"]?.("[OpenChess AuthCoordinator] Update platform username failed:", localVar12815), {
                     'success': !0x1, 'error': localVar12758(localVar12815, "Failed to update linked username.")
                 };
             }
@@ -29390,7 +29390,7 @@
                 };
             }
             catch (localVar12822) {
-                return console["debug"]?.("[ChessAssist Discord] connectDiscord failed:", localVar12822), {
+                return console["debug"]?.("[OpenChess Discord] connectDiscord failed:", localVar12822), {
                     'success': !0x1, 'error': localVar12758(localVar12822, "Unable to start Discord connection.")
                 };
             }
@@ -29423,7 +29423,7 @@
                 };
             }
             catch (localVar12827) {
-                return console["debug"]?.("[ChessAssist Discord] disconnectDiscord failed:", localVar12827), {
+                return console["debug"]?.("[OpenChess Discord] disconnectDiscord failed:", localVar12827), {
                     'success': !0x1, 'error': localVar12758(localVar12827, 'Failed\x20to\x20disconnect\x20Discord\x20account.')
                 };
             }
@@ -29459,13 +29459,13 @@
                 const localVar12837 = await this["getOrCreateInstallationId"](), { data: localVar12838, error: localVar12839 } = await localVar12705["rpc"]("register_device_session", {
                     'p_installation_id': localVar12837
                 });
-                return localVar12839 || !localVar12838 || !localVar12838["session_id"] ? (console["debug"]?.('[ChessAssist\x20Device]\x20register_device_session\x20RPC\x20failed:', localVar12839), !0x1) : (this["state"]["deviceSession"] = {
+                return localVar12839 || !localVar12838 || !localVar12838["session_id"] ? (console["debug"]?.('[OpenChess\x20Device]\x20register_device_session\x20RPC\x20failed:', localVar12839), !0x1) : (this["state"]["deviceSession"] = {
                     'sessionId': localVar12838["session_id"], 'installationId': localVar12837, 'isActive': !0x0, 'lastHeartbeat': new Date()["toISOString"]()
                 }
                     , await localVar12701['setItem'](localVar12755, JSON["stringify"](this["state"]['deviceSession'])), !0x0);
             }
             catch (localVar12840) {
-                return console["debug"]?.("[ChessAssist Device] registerDeviceSession error:", localVar12840), !0x1;
+                return console["debug"]?.("[OpenChess Device] registerDeviceSession error:", localVar12840), !0x1;
             }
         }
         ['subscribeToRealtimeRevocation'](localVar12841) {
@@ -29476,7 +29476,7 @@
                         'event': "UPDATE", 'schema': "public", 'table': "device_sessions", 'filter': "user_id=eq."["concat"](localVar12841)
                     }, localVar12843 => {
                         const localVar12844 = this["state"]["deviceSession"]?.['sessionId'];
-                        localVar12843?.["new"] && localVar12843["new"]['id'] === localVar12844 && localVar12843['new']["is_active"] === !0x1 && (console['debug']?.("[ChessAssist Realtime] Active device session was revoked by another device."), this["handleDeviceRevocation"]());
+                        localVar12843?.["new"] && localVar12843["new"]['id'] === localVar12844 && localVar12843['new']["is_active"] === !0x1 && (console['debug']?.("[OpenChess Realtime] Active device session was revoked by another device."), this["handleDeviceRevocation"]());
                     }), localVar12845 = localVar12842;
                     typeof localVar12845?.['on'] == 'function' && localVar12845['on']("postgres_changes", {
                         'event': '*', 'schema': "public", 'table': "premium_entitlements", 'filter': "user_id=eq."["concat"](localVar12841)
@@ -29487,7 +29487,7 @@
                 }
             }
             catch (localVar12846) {
-                console["debug"]?.("[ChessAssist Realtime] Failed to subscribe to revocation channel:", localVar12846);
+                console["debug"]?.("[OpenChess Realtime] Failed to subscribe to revocation channel:", localVar12846);
             }
         }
         ["unsubscribeRealtimeRevocation"]() {
@@ -29508,11 +29508,11 @@
                             'p_session_id': this['state']["deviceSession"]["sessionId"], 'p_installation_id': this['state']["deviceSession"]["installationId"]
                         });
                         if (localVar12848 && localVar12762(localVar12848)) {
-                            console["debug"]?.('[ChessAssist\x20Device]\x20Transient\x20network\x20error\x20during\x20heartbeat:', localVar12848);
+                            console["debug"]?.('[OpenChess\x20Device]\x20Transient\x20network\x20error\x20during\x20heartbeat:', localVar12848);
                             return;
                         }
                         if (localVar12848 || !localVar12847?.["valid"]) {
-                            console["debug"]?.('[ChessAssist\x20Device]\x20Heartbeat\x20indicated\x20session\x20revocation:', localVar12847?.['reason']), this["handleDeviceRevocation"]();
+                            console["debug"]?.('[OpenChess\x20Device]\x20Heartbeat\x20indicated\x20session\x20revocation:', localVar12847?.['reason']), this["handleDeviceRevocation"]();
                             return;
                         }
                         const localVar12849 = this['state']['entitlement']?.["expiresAt"];
@@ -29522,7 +29522,7 @@
                         }
                     }
                     catch (localVar12851) {
-                        console["debug"]?.("[ChessAssist Device] Heartbeat network error:", localVar12851);
+                        console["debug"]?.("[OpenChess Device] Heartbeat network error:", localVar12851);
                     }
             }, localVar12756);
         }
@@ -29565,7 +29565,7 @@
                     'ascending': !0x1
                 })['limit'](0x1)["maybeSingle"]();
                 if (localVar12860) {
-                    console['debug']?.("[ChessAssist Entitlement] Verification failed (failing closed):", localVar12860), this["stopEntitlementTimer"]();
+                    console['debug']?.("[OpenChess Entitlement] Verification failed (failing closed):", localVar12860), this["stopEntitlementTimer"]();
                     const localVar12861 = {
                         ...this["state"]["user"], 'plan': "free"
                     };
@@ -29588,7 +29588,7 @@
                 });
             }
             catch (localVar12866) {
-                console['debug']?.('[ChessAssist\x20Entitlement]\x20Unexpected\x20verification\x20error\x20(failing\x20closed):', localVar12866), this["stopEntitlementTimer"]();
+                console['debug']?.('[OpenChess\x20Entitlement]\x20Unexpected\x20verification\x20error\x20(failing\x20closed):', localVar12866), this["stopEntitlementTimer"]();
                 const localVar12867 = {
                     ...this["state"]["user"], 'plan': "free"
                 };
@@ -29625,7 +29625,7 @@
                 })['limit'](0x1)["maybeSingle"]();
                 let localVar12877 = !0x1;
                 if (localVar12876)
-                    console["debug"]?.('[ChessAssist\x20Entitlement]\x20Query\x20failed\x20during\x20session\x20load\x20(failing\x20closed):', localVar12876), this["stopEntitlementTimer"](), this["state"]["entitlement"] = {
+                    console["debug"]?.('[OpenChess\x20Entitlement]\x20Query\x20failed\x20during\x20session\x20load\x20(failing\x20closed):', localVar12876), this["stopEntitlementTimer"](), this["state"]["entitlement"] = {
                         'isPremium': !0x1, 'verified': !0x1, 'checkedAt': localVar12869, 'verificationError': localVar12758(localVar12876, "ENTITLEMENT_VERIFICATION_FAILED")
                     };
                 else {
@@ -29640,7 +29640,7 @@
                 };
             }
             catch (localVar12879) {
-                console["debug"]?.("[ChessAssist AuthCoordinator] Failed to load user profile or discord status:", localVar12879), this["stopEntitlementTimer"](), this["state"]["entitlement"] = {
+                console["debug"]?.("[OpenChess AuthCoordinator] Failed to load user profile or discord status:", localVar12879), this["stopEntitlementTimer"](), this["state"]["entitlement"] = {
                     'isPremium': !0x1, 'verified': !0x1, 'checkedAt': localVar12869, 'verificationError': localVar12758(localVar12879, "ENTITLEMENT_VERIFICATION_FAILED")
                 }
                     , this['state']['user'] && (this['state']["user"] = {
@@ -29729,7 +29729,7 @@
         return new Promise(localVar12898 => {
             typeof chrome < 'u' && chrome?.["runtime"]?.["sendMessage"] ? chrome['runtime']["sendMessage"](localVar12897, localVar12899 => {
                 if (chrome["runtime"]["lastError"]) {
-                    console["debug"]?.("[ChessAssist AuthProvider] Background messaging fallback:", chrome["runtime"]["lastError"]["message"]), localVar12898(localVar12899);
+                    console["debug"]?.("[OpenChess AuthProvider] Background messaging fallback:", chrome["runtime"]["lastError"]["message"]), localVar12898(localVar12899);
                     return;
                 }
                 localVar12898(localVar12899);
@@ -29883,7 +29883,7 @@
                 };
         }
         catch (localVar12949) {
-            console["debug"]?.('[ChessAssist]\x20chrome.tabs.create\x20failed,\x20trying\x20fallback:', localVar12949);
+            console["debug"]?.('[OpenChess]\x20chrome.tabs.create\x20failed,\x20trying\x20fallback:', localVar12949);
         }
         try {
             const localVar12950 = globalThis["browser"];
@@ -29895,7 +29895,7 @@
                 };
         }
         catch (localVar12951) {
-            console['debug']?.("[ChessAssist] browser.tabs.create failed, trying fallback:", localVar12951);
+            console['debug']?.("[OpenChess] browser.tabs.create failed, trying fallback:", localVar12951);
         }
         try {
             if (typeof chrome < 'u' && typeof chrome?.['runtime']?.["sendMessage"] == "function") {
@@ -29928,7 +29928,7 @@
             }
         }
         catch (localVar12955) {
-            console["debug"]?.("[ChessAssist] Background OPEN_EXTERNAL_URL fallback to window.open:", localVar12955);
+            console["debug"]?.("[OpenChess] Background OPEN_EXTERNAL_URL fallback to window.open:", localVar12955);
         }
         if (typeof window < 'u' && typeof window['open'] == "function")
             try {
@@ -29994,7 +29994,7 @@
                         })
                     }), (0x0, localVar6028['jsxs'])('div', {
                         'className': "flex flex-col items-center text-center px-[20px] pt-[20px] pb-[14px] border-b border-white/[0.06]", 'children': [(0x0, localVar6028["jsx"])("img", {
-                                'src': localVar9931, 'alt': "ChessAssist", 'className': "w-[44px] h-[44px] rounded-[10px] object-contain shadow-md"
+                                'src': localVar9931, 'alt': "OpenChess", 'className': "w-[44px] h-[44px] rounded-[10px] object-contain shadow-md"
                             }), (0x0, localVar6028["jsxs"])('div', {
                                 'className': 'mt-[6px]\x20text-[15px]\x20font-extrabold\x20tracking-tight\x20leading-none', 'children': [(0x0, localVar6028["jsx"])('span', {
                                         'className': 'text-white', 'children': 'Chess'
@@ -30091,7 +30091,7 @@
                                         'type': "button", 'onClick': () => localVar13001(!localVar13000), 'style': {
                                             'position': "fixed", 'bottom': "20px", 'right': "20px", 'zIndex': 0x7fffffff, 'pointerEvents': "auto"
                                         },
-                                        'className': "\n                      relative\n                      flex h-[46px] w-[46px]\n                      items-center justify-center\n                      rounded-[5px]\n                      border-0\n                      bg-transparent\n                      p-0\n                      cursor-pointer\n                      select-none\n                    ", 'title': "Toggle ChessAssist Panel", 'initial': {
+                                        'className': "\n                      relative\n                      flex h-[46px] w-[46px]\n                      items-center justify-center\n                      rounded-[5px]\n                      border-0\n                      bg-transparent\n                      p-0\n                      cursor-pointer\n                      select-none\n                    ", 'title': "Toggle OpenChess Panel", 'initial': {
                                             'opacity': 0x0, 'scale': 0.9
                                         },
                                         'animate': {
@@ -30107,7 +30107,7 @@
                                             'type': "spring", 'stiffness': 0x1a4, 'damping': 0x18
                                         },
                                         'children': [(0x0, localVar6028["jsx"])("img", {
-                                                'src': localVar9931, 'alt': "ChessAssist", 'width': 0x2e, 'height': 0x2e, 'className': '\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20block\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20h-[46px]\x20w-[46px]\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20rounded-[5px]\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20object-contain\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20'
+                                                'src': localVar9931, 'alt': "OpenChess", 'width': 0x2e, 'height': 0x2e, 'className': '\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20block\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20h-[46px]\x20w-[46px]\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20rounded-[5px]\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20object-contain\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20'
                                             }), localVar13000 && (0x0, localVar6028['jsx'])(localVar6753["span"], {
                                                 'className': "\n                          pointer-events-none\n                          absolute inset-[-3px]\n                          rounded-[8px]\n                          border border-[#e8b86a]/80\n                          shadow-[0_0_0_1px_rgba(232,184,106,0.15),0_0_14px_rgba(232,184,106,0.18)]\n                        ", 'initial': {
                                                     'opacity': 0x0, 'scale': 0.94
@@ -30170,12 +30170,12 @@
     }
     var localVar13012 = localVar6884(null), localVar13013 = !0x1;
     function localVar13014(localVar13015) {
-        console["log"]('[ChessAssist\x20Content]\x20Full\x20teardown\x20initiated.\x20Reason:', localVar13015), localVar13013 = !0x0;
+        console["log"]('[OpenChess\x20Content]\x20Full\x20teardown\x20initiated.\x20Reason:', localVar13015), localVar13013 = !0x0;
         try {
             localVar9208(), localVar9301(), localVar9320(), localVar9464(), localVar9453(), localVar8941(!0x0);
         }
         catch (localVar13016) {
-            console['debug']?.("[ChessAssist Content] Teardown error:", localVar13016);
+            console['debug']?.("[OpenChess Content] Teardown error:", localVar13016);
         }
     }
     typeof chrome < 'u' && chrome?.['runtime']?.["onMessage"] && chrome["runtime"]["onMessage"]['addListener'](localVar13017 => {
@@ -30193,7 +30193,7 @@
             'enabled': localVar13012["general"]['anonymousNames']
         }), !localVar13013 && localVar13012['general']['streamerMode'] && localVar6835("streamer_window") && (localVar9114(!0x0), localVar9521("move")));
     })["catch"](localVar13019 => {
-        console['debug']?.("[ChessAssist Content] Error loading settings:", localVar13019);
+        console['debug']?.("[OpenChess Content] Error loading settings:", localVar13019);
     }), localVar6765['onKeyChanged'](localVar6882, localVar13020 => {
         if (!localVar13020)
             return;
@@ -30234,4 +30234,4 @@
         }
     }
     localVar0001['teardownContentScript'] = localVar13014;
-}(this["ChessAssistContent"] = this["ChessAssistContent"] || {}));
+}(this["OpenChessContent"] = this["OpenChessContent"] || {}));

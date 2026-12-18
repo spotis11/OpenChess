@@ -15,5 +15,5 @@ function localVar0005() { var localVar0007 = ['12esbOXD', '142536rhGcrz', '3446b
         }
     }
 }(localVar0005, 0x81929));
-var s = '/assets/ChessAssist-logo-CJO4Zh1j.png';
+var s = '/assets/OpenChess-logo-CJO4Zh1j.png';
 export { s as t };
