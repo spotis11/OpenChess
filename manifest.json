@@ -8,10 +8,10 @@
     "default_title": "OpenChess V1 beta"
   },
   "icons": {
-    "16": "ChessAssist-logo.png",
-    "32": "ChessAssist-logo.png",
-    "48": "ChessAssist-logo.png",
-    "128": "ChessAssist-logo.png"
+    "16": "openchess-logo-128.png",
+    "32": "openchess-logo-128.png",
+    "48": "openchess-logo-128.png",
+    "128": "openchess-logo-128.png"
   },
   "permissions": [
     "activeTab",

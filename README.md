@@ -1,5 +1,7 @@
 # OpenChess
 
+<img src="openchess-logo.png" width="120" alt="OpenChess logo" />
+
 A Chrome/Chromium extension for chess.com and lichess.org with best-move arrows, live evaluation, opening book, opponent prediction, streamer mode, and a bundled multi-engine lineup.
 
 This beta is built from the Chess Assist v30.0.2 extension package with all of its assets preserved and its product identity renamed to **OpenChess V1 beta**.
@@ -26,7 +28,7 @@ The extension requests `activeTab`, `storage`, and `tabs`, with host access for 
 
 - The packaged JavaScript is minified/obfuscated from the upstream build; engine binaries and web assets are shipped byte-for-byte from the source package.
 - Manifest name/version are set to `OpenChess V1 beta` / `1.0.0`.
-- This README intentionally contains no project screenshots or third-party branding images.
+- The only image in this README is the OpenChess logo; no chess.ai photos or third-party branding images are used.
 
 ## Fair play
 
