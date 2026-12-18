@@ -1,0 +1,60 @@
+{
+  "manifest_version": 3,
+  "name": "OpenChess V1 beta",
+  "version": "1.0.0",
+  "description": "OpenChess V1 beta — improve your chess with bundled engines, best-move arrows and analysis.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "OpenChess V1 beta"
+  },
+  "icons": {
+    "16": "ChessAssist-logo.png",
+    "32": "ChessAssist-logo.png",
+    "48": "ChessAssist-logo.png",
+    "128": "ChessAssist-logo.png"
+  },
+  "permissions": [
+    "activeTab",
+    "storage",
+    "tabs"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "host_permissions": [
+    "*://*.chess.com/*",
+    "*://chess.com/*",
+    "*://*.lichess.org/*",
+    "*://lichess.org/*",
+    "https://kqxwbgllppfdixdamlzm.supabase.co/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.chess.com/*",
+        "*://chess.com/*",
+        "*://*.lichess.org/*",
+        "*://lichess.org/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "assets/*",
+        "engines/*"
+      ],
+      "matches": [
+        "*://*.chess.com/*",
+        "*://chess.com/*",
+        "*://*.lichess.org/*",
+        "*://lichess.org/*"
+      ]
+    }
+  ]
+}
