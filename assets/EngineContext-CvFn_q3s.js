@@ -2783,7 +2783,10 @@ function Nn({ children: localVar1880, requireAuth: localVar1881 = !0x0 }) {
                 else
                     localVar1960['length'] > 0x0 && (we(localVar1960), be(localVar1960));
             }
-            if (et(localVar1959, localVar1960, localVar1940["lines"][0x0]?.["formattedScore"], localVar1940["depthReached"]), localVar1885["general"]["autoPlay"] && localVar1942["status"] === "active" && localVar1959[0x0] && un(localVar1942, localVar1959[0x0], !0x0), localVar1940["lines"][0x0]) {
+            if (et(localVar1959, localVar1960, localVar1940["lines"][0x0]?.["formattedScore"], localVar1940["depthReached"]), localVar1885["general"]["autoPlay"] && localVar1942["status"] === "active" && localVar1959[0x0] && un(localVar1942, localVar1959[0x0], !0x0, (() => {
+                const localVar19670 = Math.max(0x0, Number(localVar1885["general"]["autoPlayMinDelay"]) || 0x0), localVar19671 = Math.max(localVar19670, Number(localVar1885["general"]["autoPlayMaxDelay"]) || localVar19670);
+                return localVar19671 > localVar19670 ? Math.round(localVar19670 + Math.random() * (localVar19671 - localVar19670)) : localVar19670;
+            })()), localVar1940["lines"][0x0]) {
                 const localVar1963 = localVar1940["lines"][0x0]['score'], localVar1964 = localVar1942['activeTurn'] === "Black" ? 'b' : 'w', localVar1965 = localVar1942["playerColor"] === "Black", localVar1966 = localVar1964 === 'b';
                 let localVar1967 = 0x0, localVar1968 = null;
                 localVar1963["type"] === 'mate' ? (localVar1968 = localVar1966 ? -localVar1963["moves"] : localVar1963["moves"], localVar1967 = localVar1968 > 0x0 ? 0xa : -0xa) : localVar1967 = (localVar1966 ? -localVar1963['value'] : localVar1963["value"]) / 0x64, Xt(localVar1967, localVar1968, localVar1965);

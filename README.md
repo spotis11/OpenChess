@@ -29,6 +29,7 @@ The extension requests `activeTab`, `storage`, and `tabs`, with host access for 
 - The packaged JavaScript is minified/obfuscated from the upstream build; engine binaries and web assets are shipped byte-for-byte from the source package.
 - Manifest name/version are set to `OpenChess V1 beta` / `1.0.0`.
 - Update/version checking has been removed from both the injected app and the bundled auth coordinator: no version service lookup, no "update required" popup, and no periodic version timer.
+- Autoplay has configurable **min/max delay** sliders (in the panel's Automation section); each automatic move waits a random delay in that range.
 - All visible product branding is `OpenChess`; the old ChessAssist logo assets were replaced with the OpenChess knight logo.
 - The only image in this README is the OpenChess logo; no chess.ai photos or third-party branding images are used.
 
