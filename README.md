@@ -1,4 +1,4 @@
-# OpenChess V1 beta
+# OpenChess
 
 A Chrome/Chromium extension for chess.com and lichess.org with best-move arrows, live evaluation, opening book, opponent prediction, streamer mode, and a bundled multi-engine lineup.
 
